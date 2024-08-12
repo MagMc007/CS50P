@@ -6,7 +6,7 @@ def convert(feeling1):
 
 def main():
     feeling2=input()
-    return print(convert(feeling2))
+    print(convert(feeling2))
 main()
 
 
