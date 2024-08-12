@@ -11,7 +11,7 @@ def dollars_to_float(dol):
 
 def percent_to_float(per):
     per=per.replace('%','')
-    return float(per100)
+    return float(per/100)
 
 main()
 
