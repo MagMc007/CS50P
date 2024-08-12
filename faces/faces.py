@@ -1,6 +1,6 @@
 def convert(feeling1):
     feeling1=input()
-    print(feeling1.conver())
+    feeling1.replace(':(','')
 
 
 def main(feeling2):
