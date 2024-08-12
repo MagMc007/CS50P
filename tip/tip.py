@@ -5,12 +5,13 @@ def main():
     print(f"Leave ${tip:.2f}")
 
 
-def dollars_to_float(d):
-    
+def dollars_to_float(dol):
+    dol=dol.replace('$','')
+    return int(dol)
 
-
-def percent_to_float(p):
-    # TODO
-
+def percent_to_float(per):
+    per=per.replace('%','')
+    return int(per)
 
 main()
+
