@@ -1,13 +1,13 @@
-def convert():
+def convert(feeling1):
     feeling1=input()
-    feeling1.replace(':)','\U0001F600')
-    feeling1.replce(':(','\U0001F61E')
+    feeling1= feeling1.replace(':)','😀')
+    feeling1=feeling1.replace(':(','🙁')
     return feeling1
 
 
-def main():
+def main(feeling2):
     feeling2=input()
     convert(feeling2)
-main()
+main(feeling2)
 
 
