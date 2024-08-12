@@ -1,2 +1,11 @@
-def convert(expression):
-    
+def convert(feeling1):
+    feeling1=input()
+    print(feeling1.)
+
+
+def main(feeling2):
+    feeling2=input()
+    convert(feeling2)
+
+
+
