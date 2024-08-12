@@ -7,11 +7,11 @@ def main():
 
 def dollars_to_float(dol):
     dol=dol.replace('$','')
-    return int(dol)
+    return float(dol)
 
 def percent_to_float(per):
     per=per.replace('%','')
-    return int(per)
+    return float(per)
 
 main()
 
