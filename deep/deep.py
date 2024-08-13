@@ -1,2 +1,2 @@
 msg=input('Great Question of Life, the Universe and Everything ')
-if msg==
+if msg== 42 or 
