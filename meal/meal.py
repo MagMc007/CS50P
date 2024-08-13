@@ -10,8 +10,6 @@ def convert(time):
         return 'lunch time'
     elif 18.0<=converted<=19.0:
         return 'dinner time'
-    
-
 
 if __name__ == "__main__":
     main()
