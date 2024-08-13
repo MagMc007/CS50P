@@ -1,18 +1,18 @@
 user_inp=input('enter file name: ').strip().lower().split('.')
 match user_inp[1]:
-    case '.gif':
+    case 'gif':
         print('image/gif')
-    case '.jpg':
+    case 'jpg':
         print('image/jpg')
-    case '.jpeg':
+    case 'jpeg':
         print('image/jpeg')
-    case '.png':
+    case 'png':
         print('image/png')
-    case '.pdf':
+    case 'pdf':
         print('application/pdf')
-    case '.txt':
+    case 'txt':
         print('text/.txt')
-    case '.zip':
+    case 'zip':
         print('rar/.zip')
-    case _:
+    case _ :
         print('application/octet-stream')
