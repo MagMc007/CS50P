@@ -1,6 +1,6 @@
 def main():
     time=input('what time it it? ').split(':')
-    convert(time)
+    print(convert(time))
 
 def convert(time):
     converted=float(time[0])+(float(time[1]))/100
