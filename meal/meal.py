@@ -3,7 +3,7 @@ def main():
     convert(time)
 
 def convert(time):
-    conveted=float(time[0])+(float(time[1]))/100
+    converted=float(time[0])+(float(time[1]))/100
     if 7.0<=coverted<=8.0:
         return 'breakfast time'
     elif 12.0<=converted<=13.0:
