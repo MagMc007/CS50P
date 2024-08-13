@@ -12,7 +12,5 @@ def main():
 
 def convert(time):
     return float(time[0])+(float(time[1]))/100
-
-
 if __name__ == "__main__":
     main()
