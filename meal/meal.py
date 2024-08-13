@@ -1,9 +1,15 @@
 def main():
-    time=input('what time it it? ').split(:)
+    time=input('what time it it? ').split(':')
     convert(time)
 
 def convert(time):
-    conveted=int(time[0])+int(time[1])
-
+    conveted=float(time[0])+(float(time[1]))/100
+    if 7.0<=coverted<=8.0:
+        return 'breakfast time'
+    elif 12.0<=converted<=13.0:
+        return 'lunch time'
+    elif 18.0<=converted<=19.0:
+        return 'dinner time'
+    print(convert(time))
 if __name__ == "__main__":
     main()
