@@ -11,8 +11,8 @@ match user_inp[1]:
     case 'pdf':
         print('application/pdf')
     case 'txt':
-        print('text/.txt')
+        print('text/plain')
     case 'zip':
-        print('rar/.zip')
+        print('application/zip')
     case _ :
         print('application/octet-stream')
