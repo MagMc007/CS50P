@@ -1,6 +1,5 @@
-x=float(input('x'))
-y=input('y')
-z=float(input('z'))
+expression=input('your expression here: ').split()
+
 match y:
     case '-':
         print(float(x-z))
