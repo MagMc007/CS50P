@@ -11,6 +11,6 @@ def main():
         pass
 
 def convert(time):
-    return float(time[0])+(float(time[1]))/100
+    return float(time[0])+(float(time[1]))/60
 if __name__ == "__main__":
     main()
