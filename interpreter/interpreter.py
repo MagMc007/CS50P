@@ -8,5 +8,6 @@ match y:
     case '*':
         print(float(x*z))
     case '/':
-        print(float(x/z))
+        if z!=0:
+            print(float(x/z))
 
