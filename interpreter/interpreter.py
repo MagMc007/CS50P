@@ -1,6 +1,5 @@
-expression=input('your expression here: ').split()
-
-match y:
+expression=input('your expression here: ').strip().split()
+match expression[1]:
     case '-':
         print(float(x-z))
     case '+':
