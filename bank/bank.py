@@ -1,10 +1,9 @@
 msg=input('Greeting').lower().strip().split()
-amount=''
+
 if msg[0]=='hello':
-
-
+    print('$0')
 elif msg[0][0]=='h' and msg!='hello':
-    amount='$20'
+    print('$20')
 else:
-    amount='$100'
+    print('$100')
 
