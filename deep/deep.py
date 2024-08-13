@@ -1,0 +1,2 @@
+msg=input('Great Question of Life, the Universe and Everything ')
+if msg==
