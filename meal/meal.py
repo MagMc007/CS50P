@@ -8,7 +8,7 @@ def main():
     elif 18.0<=converted<=19.0:
         print ('dinner time')
     else:
-        print ()
+        pass
 
 def convert(time):
     return float(time[0])+(float(time[1]))/100
