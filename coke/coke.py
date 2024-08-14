@@ -1,4 +1,4 @@
-inserted_coin=int()
+inserted_coin=int
 while inserted_coin<=50:
     if inserted_coin in [5,10,25]:
         inserted_coin+=int(input('Insert coin: '))
