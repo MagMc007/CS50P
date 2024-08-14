@@ -7,8 +7,10 @@ def main():
 
 
 def is_valid(plate):
-    for character in plate:
+    while plate.isalnum():
         
+
+
 
     return bool
 
