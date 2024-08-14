@@ -13,11 +13,18 @@ def is_valid(plate):
     if not 2<=len(plate)<=6:
         return False
 
-    if not plate[0].isalpha() and plate[1].isalpha():
+    if not plate[:2].isalpha():
         return False
-    if 
+    
+    if any(char.isdigit() for char in s):
+        for i, char in enumerate(s):
+            if char.isdigit():
+                if char == '0':
+                    return False
+                if not s[i:].isdigit():
+                    return False
+                break
 
-
-
+    return True
 
 main()
