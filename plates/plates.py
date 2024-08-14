@@ -10,6 +10,7 @@ def is_valid(plate):
     while plate.isalnum():
         if len(plate)<=6:
             if plate[0].isalph() and plate[1].isalph():
+                
 
 
 
