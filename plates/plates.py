@@ -8,7 +8,7 @@ def main():
 
 def is_valid(plate):
     while plate.isalnum():
-        
+        for 
 
 
 
