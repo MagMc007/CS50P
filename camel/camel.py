@@ -1,11 +1,11 @@
 camel_case=input('camelCase:')
-index=None
-for i,char in enumerate(camel_case):
+snake_case=''
+for char in camel_case:
     if char.isupper():
-        print(i)
-        index=i
-        break
-print(camel_case[:index],end='','_',end='',camel_case[index:])
+        snake_case += '_'+char.lower()
+    else:
+        snake_case+=char
+print('snake case: ',snake_case)
 
 
 
