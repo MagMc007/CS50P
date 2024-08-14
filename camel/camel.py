@@ -1,6 +1,6 @@
 camel_case=input('camelCase:')
-for i in camel_case:
-    if i.isupper():
+for i,char in enumerate(camel_case):
+    if char.isupper():
         print(enumerate(i))
 
 
