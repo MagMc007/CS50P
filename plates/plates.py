@@ -7,16 +7,16 @@ def main():
 
 
 def is_valid(plate):
-    while plate.isalnum():
+    if plate.isalnum():
         if len(plate)<=6:
             if plate[0].isalph() and plate[1].isalph():
-                if plate
+                chars=0
+                for chars in plate:
 
 
+    else:
+        return False
 
 
-
-
-    return bool
 
 main()
