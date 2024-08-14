@@ -10,8 +10,7 @@ def is_valid(plate):
     if plate.isalnum():
         if len(plate)<=6:
             if plate[0].isalpha() and plate[1].isalpha():
-                for chars in plate[2:]:
-                    if chars
+                if not plate[-1].isaplha()
                 return True
     else:
         return False
