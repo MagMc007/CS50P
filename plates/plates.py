@@ -7,9 +7,15 @@ def main():
 
 
 def is_valid(plate):
-    if plate.isalnum():
-        if len(plate)<=6:
-            if plate[0].isalpha() and plate[1].isalpha():
+    if not plate.isalnum():
+        return False
+
+    if not 2<=len(plate)<=6:
+            return False
+
+     if not plate[0].isalpha() and plate[1].isalpha():
+                return False
+
                 if not plate[-1].isaplha():
                 return True
     else:
