@@ -15,13 +15,13 @@ def is_valid(plate):
 
     if not plate[:2].isalpha():
         return False
-    
-    if any(char.isdigit() for char in s):
-        for i, char in enumerate(s):
+
+    if any(char.isdigit() for char in plate):
+        for i, char in enumerate(plate):
             if char.isdigit():
                 if char == '0':
                     return False
-                if not s[i:].isdigit():
+                if not plate[i:].isdigit():
                     return False
                 break
 
