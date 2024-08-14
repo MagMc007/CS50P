@@ -1,1 +1,2 @@
-camelcase=input('cam)
+camel_case=input('camelCase:')
+
