@@ -9,7 +9,7 @@ def main():
 def is_valid(plate):
     if plate.isalnum():
         if len(plate)<=6:
-            if plate[0].isalph() and plate[1].isalph():
+            if plate[0].isalphA() and plate[1].isalph():
                 if plate[2:].isnum() or plate[3:].isnum() or plate[4:].isnum() or plate[5:].isnum():
                     return True
     else:
