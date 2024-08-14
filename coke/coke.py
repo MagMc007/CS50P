@@ -5,4 +5,4 @@ while 0<inserted_coin<=50:
         print('Amount Due:',50-inserted_coin)
     else:
         print('Amount Due: 50')
-print('Change Owed: 0')
+print('Change Owed: ',inserted_coin-50)
