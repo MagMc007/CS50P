@@ -9,10 +9,15 @@ felipe={
     "Taco": 3.00,
     "Tortilla Salad": 8.00
 }
-
+total=0
 try:
     while True:
         order=input('Item: ')
+        total+=felipe[order]
+        
+except KeyError:
+    pass
+
 
 
 
