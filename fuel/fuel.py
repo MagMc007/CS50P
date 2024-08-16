@@ -1,4 +1,7 @@
-fuel_fraction=input('Fraction: ').split('/')
+x,y=input('Fraction: ').split('/')
+x=int(x)
+y=int(y)
+percentage=int(x*100)/y
 
-print(fuel_fraction)
+print(f"{percentage}%")
 
