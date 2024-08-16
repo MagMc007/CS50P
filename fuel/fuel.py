@@ -5,10 +5,10 @@ def main():
             x=int(x)
             y=int(y)
             percent=int((x*100)/y)
-            
+
             if percent<1:
                 return 'E'
-            elif 99<=percent<100:
+            elif 99<=percent<=100:
                 return 'F'
 
             return f'{percent}%'
