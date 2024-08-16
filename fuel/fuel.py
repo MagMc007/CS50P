@@ -1,21 +1,23 @@
-def percentage_fuel(x,y):
+def main():
     while True:
         try:
             x,y=input('Fraction').split('/')
             x=int(x)
             y=int(y)
             percent=int((x*100)/y)
+            
             if percent<1:
                 return 'E'
-            elif percent
+            elif 99<=percent<100:
+                return 'F'
 
-
+            return f'{percent}%'
 
         except (ValueError, ZeroDivisionError):
             pass
+main()
 
-        else:
-            break
+
 
 
 
