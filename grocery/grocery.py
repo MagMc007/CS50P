@@ -6,6 +6,8 @@ while True:
         count+=count
         grocery_list.update({count:groceries})
         
+    except KeyError:
+        pass
 
     except EOFError:
         break
