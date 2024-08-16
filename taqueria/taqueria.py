@@ -14,6 +14,7 @@ while True:
     try:
          order=input('Item: ').title()
          total+=felipe[order]
+         totl=round(total,3)
          print(f'Total: ${total}')
     except EOFError:
         break
