@@ -5,6 +5,7 @@ while True:
         groceries=input().upper()
         count+=count
         grocery_list.update({count:groceries})
+        
 
     except EOFError:
         break
