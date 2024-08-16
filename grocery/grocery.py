@@ -1,5 +1,5 @@
 grocery_list={}
-count=0
+count=1
 while True:
     try:
         groceries=input().upper()
