@@ -5,12 +5,12 @@ while True:
         y=int(y)
         percent=int((x*100)/y)
 
-   # except (ValueError, ZeroDivisionError):
-    #    pass
+    except (ValueError, ZeroDivisionError):
+        pass
 
     else:
         break
-        print(f'{percent}%')
+         print(f'{percent}%')
 
 
 
