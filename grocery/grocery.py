@@ -1,9 +1,8 @@
 grocery_list={}
-count=1
 while True:
     try:
         groceries=input().upper().strip()
-        count+=count
+        
         grocery_list.update({count:groceries})
         for item in grocery_list:
 
