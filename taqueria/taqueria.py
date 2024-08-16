@@ -10,13 +10,18 @@ felipe={
     "Tortilla Salad": 8.00
 }
 total=0
-try:
-    while True:
-        order=input('Item: ')
-        total+=felipe[order]
-        
-except KeyError:
-    pass
+while True:
+    try:
+         order=input('Item: ')
+         total+=felipe[order]
+         print(f'Total: ${total}')
+         
+
+
+    except KeyError:
+        pass
+
+
 
 
 
