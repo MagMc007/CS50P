@@ -4,8 +4,7 @@ def main():
             x,y=input('Fraction: ').split('/')
             x=int(x)
             y=int(y)
-            percent=int((x*100)/y)
-
+            percent=round((x*100)/y)
             if percent<=1:
                 return 'E'
             elif 99<=percent<=100:
