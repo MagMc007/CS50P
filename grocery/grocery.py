@@ -8,6 +8,6 @@ while True:
 
     except EOFError:
         break
-    else:
-        print(grocery_list)
+
+print(grocery_list)
 
