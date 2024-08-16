@@ -1,6 +1,11 @@
-grocery_list=[]
+grocery_list={}
+def
 while True:
     try:
-        groceries=input()
-        grocerylist.append()
+        groceries=input().upper()
+        
+
+    except EOFError:
+        break
+
 
