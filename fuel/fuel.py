@@ -4,7 +4,7 @@ try:
     y=int(y)
     percentage=int((x*100)/y)
 except (ZeroDivisionError , ValueError):
-    print('you can't divide using that')
+    print("you cannot divide using that")
 else:
     print(f'{percentage}%')
 
