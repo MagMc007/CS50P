@@ -12,7 +12,7 @@ felipe={
 total=0
 while True:
     try:
-         order=input('Item: ').titlecase()
+         order=input('Item: ').title()
          total+=felipe[order]
          print(f'Total: ${total}')
     except EOFError:
