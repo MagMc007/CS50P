@@ -15,9 +15,8 @@ while True:
          order=input('Item: ')
          total+=felipe[order]
          print(f'Total: ${total}')
-         
-
-
+    except EOFError:
+        break
     except KeyError:
         pass
 
