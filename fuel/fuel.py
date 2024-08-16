@@ -15,7 +15,7 @@ def main():
 
         except (ValueError, ZeroDivisionError):
             pass
-main()
+print(main())
 
 
 
