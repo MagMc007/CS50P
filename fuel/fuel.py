@@ -12,8 +12,8 @@ def main():
                 return 'F'
             elif percent>100:
                 pass
-
-            return f'{percent}%'
+            else:
+                return f'{percent}%'
 
         except (ValueError, ZeroDivisionError):
             pass
