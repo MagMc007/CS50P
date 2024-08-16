@@ -3,5 +3,6 @@ while True:
         x,y=inuput('Fraction').split('/')
         x=int(x)
         y=int(y)
-        
+    
+
 
