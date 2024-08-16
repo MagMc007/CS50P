@@ -1,3 +1,5 @@
+def percentage(x,y):
+    if x
 try:
     x,y=input('Fraction: ').split('/')
     x=int(x)
