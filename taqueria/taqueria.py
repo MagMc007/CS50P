@@ -9,7 +9,12 @@ felipe={
     "Taco": 3.00,
     "Tortilla Salad": 8.00
 }
-order=input('Item: ')
-while True:
-    
+
+try:
+    while True:
+        order=input('Item: ')
+
+
+
+
 
