@@ -10,6 +10,8 @@ def main():
                 return 'E'
             elif 99<=percent<=100:
                 return 'F'
+            elif percent>100:
+                pass
 
             return f'{percent}%'
 
