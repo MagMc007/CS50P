@@ -12,7 +12,18 @@ months=[
     "November",
     "December"
 ]
-user_input=input('Date: ')
+while True:
+    user_input=input('Date: ')
+    if '/' in user_input:
+        user_input=user_input.split('/')
+        break
+    else:
+         user_input=user_input.split()
+         if user_input[0] in months:
+             break
+         else:
+             pass
+
 
 
 
