@@ -24,9 +24,8 @@ while True:
         break
     #when input is month day,yr
     elif ',' in user_input:
-         user_input=user_input.split(',')
-         md,y=user_input
-         d,y=dy.strip(',')
+         md,y=user_input.split(',')
+         m,d=md.split()
          d=int(d)
          y=int(y)
              #adding one for indexing starts from 0
