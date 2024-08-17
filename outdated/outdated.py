@@ -18,7 +18,7 @@ if '/' in user_input:
     user_input=user_input.split('/')
 else:
     user_input=user_input.split()
-    user_input[0]=user_input[0].capitalze()
+    user_input[0]=user_input[0].capitalize()
 print(user_input)
 
 
