@@ -14,6 +14,6 @@ while True:
         break
 
 for groceries in grocery_list:
-    print(f'{grocery_list[groceries]},{groceries}')
+    print(f'{grocery_list[groceries]} {groceries}')
 
 
