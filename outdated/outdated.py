@@ -27,6 +27,8 @@ while True:
          if user_input[0].capitalize() in months:
              user_input[0]=user_input[0].capitalize()
              m,d,y=user_input
+             d=int(d)
+             y=int(y)
              marker=2
              break
          else:
@@ -42,6 +44,8 @@ if marker==1:
         print(f'{y}-{m}-{d}')
 elif marker==2:
     
+
+
 
 
 
