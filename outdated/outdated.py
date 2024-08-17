@@ -25,16 +25,14 @@ while True:
     #when input is month day,yr
     elif ',' in user_input:
          user_input=user_input.split(',')
-         if user_input[0] in months:
-             m,dy=user_input
-             d,y=dy.strip(',')
-             d=int(d)
-             y=int(y)
+         m,dy=user_input
+         d,y=dy.strip(',')
+         d=int(d)
+         y=int(y)
              #adding one for indexing starts from 0
-             m=months.index(m)+1
-             break
-         else:
-             pass
+         m=months.index(m)+1
+         break
+         
 #formatting
 if m<10 and d<10:
     print(f'{y}-0{m}-0{d}')
