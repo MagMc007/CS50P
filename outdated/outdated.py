@@ -31,12 +31,12 @@ while True:
              d,y=dy.strip(',')
              d=int(d)
              y=int(y)
-             #adding one 
+             #adding one for indexing starts from 0
              m=months.index(m)+1
              break
          else:
              pass
-
+#formatting
 if m<10 and d<10:
     print(f'{y}-0{m}-0{d}')
 elif m>10 and d<10:
