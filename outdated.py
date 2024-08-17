@@ -13,4 +13,6 @@ months=[
     "December"
 ]
 
-user_input=input('Date: ').split('/',)
+user_input=input('Date: ')
+if '/' in user_input:
+    
