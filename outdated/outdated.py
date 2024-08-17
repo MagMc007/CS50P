@@ -32,7 +32,7 @@ while True:
                 #adding one for indexing starts from 0
             m = months.index(m)+1
 
-            break
+            
         if m<12 or d>31 or m>1 or d<1:
             raise DateError
 
@@ -40,7 +40,7 @@ while True:
 
         break
     except (DateError, IndexError):
-        pass`
+        pass
 
 
 
