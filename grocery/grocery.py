@@ -12,8 +12,8 @@ while True:
 
     except EOFError:
         break
-    else:
-        for groceries in grocery_list:
-            print(f'{grocery_list[groceries]},{groceries}')
+
+for groceries in grocery_list:
+    print(f'{grocery_list[groceries]},{groceries}')
 
 
