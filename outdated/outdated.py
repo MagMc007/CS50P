@@ -12,7 +12,6 @@ months=[
     "November",
     "December"
 ]
-marker=0
 while True:
     user_input=input('Date: ')
     if '/' in user_input:
@@ -41,6 +40,8 @@ if marker==1:
         print(f'{y}-0{m}-{d}')
     else:
         print(f'{y}-{m}-{d}')
+elif marker==2:
+    
 
 
 
