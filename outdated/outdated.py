@@ -15,6 +15,7 @@ months=[
 while True:
     user_input=input('Date: ')
     try:
+        #when input is in mm/dd/yyyy
         if '/' in user_input:
             user_input=user_input.split('/')
             m,d,y=user_input
@@ -22,8 +23,10 @@ while True:
             d=int(d)
             y=int(y)
             break
+        #when iput is in month day,yr
         elif ',' in user_input:
             user_input=user_input.split()
+
             if user_input[0].capitalize() in months:
                 user_input[0]=user_input[0].capitalize()
                 m,dy=user_input
@@ -32,6 +35,7 @@ while True:
                 y=int(y)
                 m=months.index(m)+1
                 break
+
             else:
                 pass
 
