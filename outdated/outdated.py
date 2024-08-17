@@ -43,7 +43,15 @@ if marker==1:
     else:
         print(f'{y}-{m}-{d}')
 elif marker==2:
-    
+    m=months.index(m)
+    if m<10 and d<10:
+        print(f'{y}-0{m}-0{d}')
+    elif m>10 and d<10:
+        print(f'{y}-{m}-0{d}')
+    elif m<10 and d>10:
+        print(f'{y}-0{m}-{d}')
+    else:
+        print(f'{y}-{m}-{d}')
 
 
 
