@@ -13,5 +13,4 @@ months=[
     "December"
 ]
 
-
 user_input=input('Date: ').split('/',)
