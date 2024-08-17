@@ -30,12 +30,13 @@ while True:
             y = int(y)
             m = months.index(m)+1
 
-        if m<12 or d>31 or m>1 or d<1:
+        if m>12 or d>31 or m<1 or d<1:
             raise ValueError
 
         print(f'{y:04}-{m:02}-{d:02}')
 
         break
+    
     except (ValueError, IndexError):
         pass
 
