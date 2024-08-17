@@ -32,16 +32,14 @@ while True:
                 #adding one for indexing starts from 0
             m=months.index(m)+1
             break
-        if m<12 or d>31 or m>1 or
-#formatting
-if m<10 and d<10:
-    print(f'{y}-0{m}-0{d}')
-elif m>10 and d<10:
-    print(f'{y}-{m}-0{d}')
-elif m<10 and d>10:
-    print(f'{y}-0{m}-{d}')
-else:
-    print(f'{y}-{m}-{d}')
+        if m<12 or d>31 or m>1 or d<1:
+            raise DateError
+        print(f'{y:04}-{m:02}-{d:02}')
+        break
+    except (DateError, IndexError):
+        pass
+
+
 
 
 
