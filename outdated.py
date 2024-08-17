@@ -15,7 +15,13 @@ months=[
 
 user_input=input('Date: ')
 if '/' in user_input:
-    user_input=useer_input.split('/')
+    user_input=user_input.split('/')
 else:
-    user_input.split()
+    user_input=user_input.split()
+print(user_input)
+
+
+
+
+
 
