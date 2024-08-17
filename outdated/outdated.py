@@ -17,7 +17,7 @@ while True:
     #when input is mm/dd/yyyy
     try:
         if '/' in user_input:
-          m, d, y = user_input.split('/')
+            m, d, y = user_input.split('/')
             m = int(m)
             d = int(d)
             y = int(y)
@@ -36,7 +36,7 @@ while True:
         print(f'{y:04}-{m:02}-{d:02}')
 
         break
-    
+
     except (ValueError, IndexError):
         pass
 
