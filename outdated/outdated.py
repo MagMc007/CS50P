@@ -25,8 +25,7 @@ while True:
     #when input is month day,yr
     elif ',' in user_input:
          user_input=user_input.split(',')
-         if user_input[0].capitalize() in months:
-             user_input[0]=user_input[0].capitalize()
+         if user_input[0] in months:
              m,dy=user_input
              d,y=dy.strip(',')
              d=int(d)
