@@ -18,7 +18,7 @@ while True:
         user_input=user_input.split('/')
         break
     else:
-         user_input=user_input.split()
+         user_input=user_input.split().capitalize()
          if user_input[0] in months:
              break
          else:
