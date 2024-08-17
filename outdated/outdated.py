@@ -25,19 +25,22 @@ while True:
             break
         #when input is month day,yr
         elif ',' in user_input:
-            md,y=user_input.split(',')
-            m,d=md.split()
-            d=int(d)
-            y=int(y)
+            md , y= user_input.split(',')
+            m , d= md.split()
+            d = int(d)
+            y = int(y)
                 #adding one for indexing starts from 0
-            m=months.index(m)+1
+            m = months.index(m)+1
+
             break
         if m<12 or d>31 or m>1 or d<1:
             raise DateError
+
         print(f'{y:04}-{m:02}-{d:02}')
+
         break
     except (DateError, IndexError):
-        pass
+        pass`
 
 
 
