@@ -17,7 +17,7 @@ user_input=input('Date: ')
 if '/' in user_input:
     user_input=user_input.split('/')
 else:
-    user_input=user_input.split()
+    user_input=user_input.split().capitalize()
 print(user_input)
 
 
