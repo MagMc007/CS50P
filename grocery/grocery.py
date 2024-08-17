@@ -16,7 +16,7 @@ while True:
     except EOFError:
         break
 
-for groceries in grocery_list:
+for groceries in sorted(grocery_list):
     print(f'{grocery_list[groceries]} {groceries}')
 
 
