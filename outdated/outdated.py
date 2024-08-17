@@ -18,6 +18,9 @@ while True:
     if '/' in user_input:
         user_input=user_input.split('/')
         m,d,y=user_input
+        m=int(m)
+        d=int(d)
+        y=int(y)
         marker=1
         break
     else:
@@ -38,7 +41,7 @@ if marker==1:
         print(f'{y}-0{m}-{d}')
     else:
         print(f'{y}-{m}-{d}')
-        
+
 
 
 
