@@ -17,8 +17,7 @@ while True:
     #when input is mm/dd/yyyy
     try:
         if '/' in user_input:
-            user_input = user_input.split('/')
-            m, d, y
+          m, d, y = user_input.split('/')
             m = int(m)
             d = int(d)
             y = int(y)
