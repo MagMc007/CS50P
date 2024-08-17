@@ -15,23 +15,24 @@ months=[
 while True:
     user_input=input('Date: ')
     #when input is mm/dd/yyyy
-    if '/' in user_input:
-        user_input=user_input.split('/')
-        m,d,y=user_input
-        m=int(m)
-        d=int(d)
-        y=int(y)
-        break
-    #when input is month day,yr
-    elif ',' in user_input:
-         md,y=user_input.split(',')
-         m,d=md.split()
-         d=int(d)
-         y=int(y)
-             #adding one for indexing starts from 0
-         m=months.index(m)+1
-         break
-
+    try:
+        if '/' in user_input:
+            user_input=user_input.split('/')
+            m,d,y=user_input
+            m=int(m)
+            d=int(d)
+            y=int(y)
+            break
+        #when input is month day,yr
+        elif ',' in user_input:
+            md,y=user_input.split(',')
+            m,d=md.split()
+            d=int(d)
+            y=int(y)
+                #adding one for indexing starts from 0
+            m=months.index(m)+1
+            break
+        if m<12 or d>31 or m>1 or
 #formatting
 if m<10 and d<10:
     print(f'{y}-0{m}-0{d}')
