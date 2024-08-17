@@ -18,7 +18,7 @@ while True:
     try:
         if '/' in user_input:
             user_input = user_input.split('/')
-            m, d, y = user_input
+            m, d, y
             m = int(m)
             d = int(d)
             y = int(y)
@@ -31,7 +31,6 @@ while True:
             y = int(y)
                 #adding one for indexing starts from 0
             m = months.index(m)+1
-
 
         if m<12 or d>31 or m>1 or d<1:
             raise ValueError
