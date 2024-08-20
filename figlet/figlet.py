@@ -15,11 +15,11 @@ def main():
         if font != "-f" and font != "--font":
             sys.exit("Invalid Usage")
 
-        elif not req_font in figlet.getFonts():
-            sys.exit("Inavalid usage")
-
         font = sys.argv[1]
         req_font = sys.argv[2]
+
+        if not req_font in figlet.getFonts():
+            sys.exit("Inavalid usage")
 
         figlet.setFont(font=req_font)
         print(figlet.renderText(user_input))
