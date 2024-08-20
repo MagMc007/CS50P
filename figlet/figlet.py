@@ -12,6 +12,7 @@ def main():
         font=choices(figlet.getFonts())
 
     elif sys.argv[1]== "-f" and sys.argv[1] == "--font":
+        
         font=sys.argv[2]
 
         if not font in figlet.getFonts():
