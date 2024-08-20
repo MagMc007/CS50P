@@ -6,6 +6,7 @@ def main():
         sys.exit('Invalid Usage')
 
     user_input=input()
+    print(user_input.
 
 
 
