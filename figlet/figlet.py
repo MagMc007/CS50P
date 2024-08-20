@@ -10,7 +10,7 @@ def main():
     if len(sys.argv)==1:
         user_input = input()
         font=choices(figlet.getFonts())
-        font=setFont(font=font)
+        font=figlet.setFont(font=font)
         print(figlet.renderText(user_input))
 
     else:
@@ -19,7 +19,7 @@ def main():
         if not sys.argv[2] in figlet.getFonts():
             sys.exit('Invalid usage')
         user_input=input()
-        font=sys.argv[2]
+        font=figlet.setFont(font=sys.argv[2])
         print(figlet.renderText(user_input))
 
 
