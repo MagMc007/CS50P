@@ -16,12 +16,12 @@ def main():
 
         if not font in figlet.getFonts():
             sys.exit('Invalid usage')
-
-        user_input=input()
+            
         figlet.setFont(font=font)
+        user_input=input()
 
         print(figlet.renderText(user_input))
-        
+
     else:
         sys.exit('Invalid usage')
 
