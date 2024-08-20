@@ -1,6 +1,9 @@
 import sys
 import pyfiglet
 def main():
-    font=sys.arrgV[1]
+    font=sys.argV[1]
+    
+    user_input=input()
+
 
 
