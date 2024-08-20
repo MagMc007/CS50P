@@ -16,14 +16,15 @@ def main():
 
         if not font in figlet.getFonts():
             sys.exit('Invalid usage')
-            
-        figlet.setFont(font=font)
-        user_input=input()
 
-        print(figlet.renderText(user_input))
+        figlet.setFont(font=font)
 
     else:
         sys.exit('Invalid usage')
+
+    user_input=input()
+
+    print(figlet.renderText(user_input))
 
 if __name__=='__main__':
     main()
