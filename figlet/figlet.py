@@ -8,14 +8,21 @@ figlet=Figlet()
 def main():
 
     if len(sys.argv)==1:
-        req_font=choices(figlet.getFonts())
+        user_input = input()
+        font=choices(figlet.getFonts())
+        font=setFont(font=font)
+        print(figlet.renderText(user_input))
 
-    elif font != "-f" or font != "--font":
-        sys.exit("Invalid Usage")
-    elif not sys.argv[2] in figlet.getFonts():
-        sys.exit('Invalid usage')
+    else:
+        if font != "-f" or font != "--font":
+            sys.exit("Invalid Usage")
+        if not sys.argv[2] in figlet.getFonts():
+            sys.exit('Invalid usage')
+        user_input=input()
+        font=sys.argv[2]
+        print(figlet.renderText(user_input))
 
-    user_input = input()
+
 
 
 
