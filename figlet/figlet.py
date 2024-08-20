@@ -11,5 +11,5 @@ def main():
     user_input = input()
     print(figlet.rendertext(user_input))
 
-if __name__=="__main__':
+if __name__=='__main__':
     main()
