@@ -1,5 +1,5 @@
 import sys
-import FIGlet
+#import FIGlet
 def main():
     if sys.argv[]
 
