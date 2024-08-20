@@ -14,7 +14,7 @@ def main():
         print(figlet.renderText(user_input))
 
     else:
-        if font != "-f" or font != "--font":
+        if font != "-f" and font != "--font":
             sys.exit("Invalid Usage")
         if not sys.argv[2] in figlet.getFonts():
             sys.exit('Invalid usage')
