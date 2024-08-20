@@ -1,15 +1,20 @@
 import sys
-import pyfiglet
+from pyfiglet import Figlet
+
+figlet = Figlet()
 
 
 def main():
     font = sys.argv[1]
+    req_font = sys.argv[2]
+
     if font != "-f" or font != "--font":
         sys.exit("Invalid Usage")
-    req_font = sys.argv[2]
-    figlet = pyfiglet.(font=req_font)
+
     user_input = input()
+    figlet.setFont(font=req_font)
     print(figlet.rendertext(user_input))
 
-if __name__=='__main__':
+
+if __name__ == "__main__":
     main()
