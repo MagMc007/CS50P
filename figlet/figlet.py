@@ -6,13 +6,13 @@ figlet=Figlet()
 
 
 def main():
-    
+
     if len(sys.argv)==1:
         req_font=choices(figlet.getFonts())
 
     elif font != "-f" or font != "--font":
         sys.exit("Invalid Usage")
-    elif not sys.argv[2] in figletgetFonts():
+    elif not sys.argv[2] in figlet.getFonts():
         sys.exit('Invalid usage')
 
     user_input = input()
