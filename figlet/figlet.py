@@ -23,12 +23,5 @@ def main():
 
         print(figlet.renderText(user_input))
 
-
-
-
-
-
-    print(figlet.rendertext(user_input))
-
 if __name__=='__main__':
     main()
