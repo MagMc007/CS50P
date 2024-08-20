@@ -7,7 +7,7 @@ def main():
     if font != "-f" or font != "--font":
         sys.exit("Invalid Usage")
     req_font = sys.argv[2]
-    figlet = pyfiglet.Figlet(font=req_font)
+    figlet = pyfiglet.(font=req_font)
     user_input = input()
     print(figlet.rendertext(user_input))
 
