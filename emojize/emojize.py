@@ -1,0 +1,21 @@
+import emoji
+
+def main():
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
