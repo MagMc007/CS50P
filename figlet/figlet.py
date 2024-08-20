@@ -8,7 +8,7 @@ def main():
     font = sys.argv[1]
     req_font = sys.argv[2]
 
-    if font != "-f" or font != "--font":
+    if font != "-f" and font != "--font":
         sys.exit("Invalid Usage")
 
     user_input = input()
