@@ -6,7 +6,7 @@ figlet=Figlet()
 
 def main():
     if len(sys.argv)==1:
-        req
+        req_font=
     if font != "-f" or font != "--font":
         sys.exit("Invalid Usage")
     if not sys.argv[2] in figletgetFonts():
