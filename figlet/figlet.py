@@ -13,7 +13,7 @@ def main():
 
     user_input = input()
     figlet.setFont(font=req_font)
-    print(figlet.rendertext(user_input))
+    print(figlet.renderText(user_input))
 
 
 if __name__ == "__main__":
