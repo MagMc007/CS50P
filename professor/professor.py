@@ -1,4 +1,4 @@
-from random
+from random randint
 
 def main():
     get_level()
@@ -24,8 +24,8 @@ def generate_integer():
     end=10**lev
 
     for _ in range (10):
-        x=random.randint(start,end)
-        y=random.randint(start,end)
+        x=randint(start,end)
+        y=randint(start,end)
         return f'{x} + {y} ='
 
 main()
