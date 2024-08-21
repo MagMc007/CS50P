@@ -7,7 +7,7 @@ def main():
     while True:
         try:
             name=input('Name: ').capitalize().strip()
-            name_list.append(name)
+                name_list.append(name)
 
         except (EOFError,IndexError):
             break
@@ -17,7 +17,7 @@ def main():
     if len(name_list)>1:
         result=p.join(name_list[:])
 
-    else:
+    elif len(name_list)==1:
         result=name_list[0]
 
     print(f'Adieu, adieu, to {result}')
