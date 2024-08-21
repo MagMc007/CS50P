@@ -7,9 +7,8 @@ def main():
     while True:
         try:
             name=input('Name: ').capitalize().strip()
-            if not name:
-                continue
-            name_list.append(name)
+            if name:
+                name_list.append(name)
         except (EOFError):
             break
 
@@ -21,7 +20,7 @@ def main():
     else:
         result=name_list[0]
 
-    print('Adieu, adieu, to '+ result)
+    print(f'Adieu, adieu, to {result}')
 
 if __name__=="__main__":
     main()
