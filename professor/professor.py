@@ -1,9 +1,8 @@
 from random import randint
 
 def main():
-    result=int(input(generate_integer()'))
-    
-    score=0
+    result=int(input(generate_integer()))
+
 
 
 def get_level():
@@ -18,10 +17,10 @@ def get_level():
         except ValueError:
             pass
 
-def generate_integer():
-    lev=get_level()
-    start=10**(lev-1)
-    end=10**lev-1
+def generate_integer(level):
+
+    start=10**(level-1)
+    end=10**level-1
 
     for _ in range(10):
         x=randint(start,end)
