@@ -6,9 +6,8 @@ def main():
     while True:
         try:
             for _ in range(3):
-
-                integer = generate_integer(level)
-                result=int(input(integer))
+                x,y = generate_integer(level)
+                result=int(input(f'{x}+{y}'))
 
                 if result==integer:
                     score+=1
@@ -45,8 +44,8 @@ def generate_integer(level):
 
     x=randint(start,end)
     y=randint(start,end)
-    print(f'{x} + {y} = ')
-    return x+y
+
+    return x,y
 
 if __name__=="__main__":
     main()
