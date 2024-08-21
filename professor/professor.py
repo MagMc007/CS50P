@@ -11,7 +11,7 @@ def get_level():
     while True:
         try:
             n=int(input('Level: '))
-            if n not in [1,2,3]:
+            if not n in [1,2,3]:
                 pass
             else:
                 return n
