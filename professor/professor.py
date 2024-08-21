@@ -3,7 +3,8 @@ from random import randint
 def main():
     level=get_level()
     integer = generate_integer(level)
-    #result=int(input(integer))
+    result=int(input(integer))
+    
 
 
 
