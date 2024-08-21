@@ -9,7 +9,7 @@ def main():
             name=input('Name: ').capitalize().strip()
             if name:
                 name_list.append(name)
-        except (EOFError):
+        except (EOFError,IndexError):
             break
 
     print('/n')
