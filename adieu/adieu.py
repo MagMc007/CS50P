@@ -6,7 +6,7 @@ def main():
     name_list=[]
     while True:
         try:
-            name=input('Name ')
+            name=input('Name: ')
             name_list.append(name)
 
         except EOFError:
@@ -16,7 +16,7 @@ def main():
         result=p.join(name_list[:-1]) + ',and'+name_list[-1]
 
     else:
-        result=name_list[1]
+        result=name_list[0]
 
     print('Adieu, adieu, to'+ result)
 
