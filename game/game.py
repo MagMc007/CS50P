@@ -3,14 +3,15 @@ from random import randint
 
 def main():
     while True:
-        n = input("Level: ")
-        if not n.isdigit():
+        try:
+            while True:
+                n =int (input("Level: "))
+                if n < 0:
+                    pass
+                else:
+                    break
+        except ValueError:
             pass
-        n=int(n)
-        if n < 0 :
-            pass
-        else:
-            break
     integer = randint(1, n)
 
     while True:
