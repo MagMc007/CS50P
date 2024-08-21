@@ -1,5 +1,7 @@
 import inflect
 
+p=inflect.engine()
+
 def main():
     name_list=[]
     while True:
