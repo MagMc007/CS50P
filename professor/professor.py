@@ -17,6 +17,9 @@ def get_level():
             pass
 
 def generate_integer():
+    lev=get_level()
     for _ in range (10):
-        x=random.randint(1,)
+        x=random.randint(10^(n-1),10^n)
+        y=random.randint(10^(n-1),10^n)
+        
 
