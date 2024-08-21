@@ -4,7 +4,7 @@ from random import randint
 def main():
     while True:
         try:
-            n =int (input("Level: "))
+            n = int(input("Level: "))
             if n < 0:
                 pass
             else:
@@ -29,7 +29,6 @@ def main():
 
         except ValueError:
             pass
-
 
     print("Just right!")
 
