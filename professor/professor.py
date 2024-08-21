@@ -1,9 +1,7 @@
 from random import randint
 
 def main():
-    get_level()
-    #generate_integer()
-
+    generate_integer()
     score=0
 
 
@@ -28,6 +26,6 @@ def generate_integer():
         x=randint(start,end)
         y=randint(start,end)
         print(f'{x} + {y} =')
-    return
+    
 
 main()
