@@ -5,7 +5,7 @@ def get_positive_int(prompt):
     while True:
         try:
             n = int(input(prompt))
-            if n < 0:
+            if n <= 0:
                 pass
             else:
                 return n
