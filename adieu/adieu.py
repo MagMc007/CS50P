@@ -7,9 +7,8 @@ def main():
     while True:
         try:
             name=input('Name: ').capitalize().strip()
-            if name:
-                name_list.append(name)
-                
+            name_list.append(name)
+
         except (EOFError,IndexError):
             break
 
