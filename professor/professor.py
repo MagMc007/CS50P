@@ -7,17 +7,17 @@ def main():
         try:
             for _ in range(3):
                 x,y = generate_integer(level)
-                result=int(input(f'{x}+{y}'))
+                value=x+y
+                result=int(input(f'{x} + {y} = '))
 
-                if result==integer:
+                if result==value:
                     score+=1
-
                 else:
                     for _ in range(3):
                         print('EEE')
                         pass
-                    print(integer)
-                break
+                    print(value)
+            break
         except ValueError:
             pass
     print(f"You got{score}")
