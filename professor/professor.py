@@ -13,13 +13,14 @@ def main():
                 if result==value:
                     score+=1
                 else:
-                    for _ in range(3):
-                        print('EEE')
-                        pass
-                    print(value)
+                    raise ValueError
             break
         except ValueError:
-            pass
+             for _ in range(3):
+                print('EEE')
+                pass
+             print(value)
+
     print(f"You got {score}")
 
 
