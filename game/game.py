@@ -7,33 +7,25 @@ def get_positive_int(prompt):
             if n < 0:
                 pass
             else:
-                break
+                return n
         except ValueError:
             pass
 
 
 def main():
+    level=get_positive_int('Level: ')
 
-    integer = randint(1, n)
+    integer = randint(1, level)
 
-    while True:
-        try:
-            guess = int(input("Guess: "))
-            if guess < 0:
-                pass
-            elif guess > integer:
-                print("Too large!")
-                pass
-            elif guess < integer:
-                print("Too small!")
-                pass
-            else:
-                break
-
-        except ValueError:
-            pass
-
-    print("Just right!")
+    guess = get_positive_int("Guess: ")
+    if guess < 0:
+        pass
+    elif guess > integer:
+        print("Too large!")
+    elif guess < integer:
+        print("Too small!")
+    else:
+        print("Just right!")
 
 
 if __name__ == "__main__":
