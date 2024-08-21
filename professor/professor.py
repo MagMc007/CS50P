@@ -22,8 +22,8 @@ def generate_integer():
     lev=get_level()
 
     for _ in range (10):
-        x=random.randint(10^(lev-1),10^lev)
-        y=random.randint(10^(lev-1),10^lev)
+        x=random.randint(10**(lev-1),10**lev)
+        y=random.randint(10**(lev-1),10**lev)
         return f'{x} + {y} ='
 
 main()
