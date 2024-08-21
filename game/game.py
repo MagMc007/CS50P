@@ -1,8 +1,11 @@
 import random
 
 def main():
+    while True:
+        try:
+            n = int(input('Level: '))
+            
 
-    n = int(input('Level: '))
     integer=random.randint(1,n)
     guess=int(input('Guess: '))
     if guess>integer:
