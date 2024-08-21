@@ -14,16 +14,17 @@ def main():
         guess = int(input("Guess: "))
         if guess < 0:
             pass
+        elif guess > integer:
+            print("Too large!")
+            pass
+
+        elif guess < integer:
+            print("Too small!")
+            pass
         else:
             break
 
-    if guess > integer:
-        print("Too large!")
-        
-    elif guess < integer:
-        print("Too small!")
-    else:
-        print("Just right!")
+    print("Just right!")
 
 
 if __name__ == "__main__":
