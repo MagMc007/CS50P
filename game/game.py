@@ -1,5 +1,6 @@
 from random import randint
 
+
 def get_positive_int(prompt):
     while True:
         try:
@@ -13,13 +14,13 @@ def get_positive_int(prompt):
 
 
 def main():
-    level=get_positive_int('Level: ')
+    level = get_positive_int("Level: ")
 
     integer = randint(1, level)
 
     while True:
         guess = get_positive_int("Guess: ")
-        
+
         if guess < 0:
             pass
         elif guess > integer:
