@@ -6,10 +6,10 @@ def main():
     name_list=[]
     while True:
         try:
-            name=input('Name: ')
+            name=input('Name: ').capitalize().strip()
             name_list.append(name)
 
-        except EOFError:
+        except (EOFError:
             break
     print('/n')
     if len(name_list)>1:
