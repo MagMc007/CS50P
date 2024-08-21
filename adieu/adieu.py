@@ -4,11 +4,12 @@ p=inflect.engine()
 
 def main():
     name_list=[]
+    
     while True:
         try:
             name=input('Name: ').capitalize().strip()
             name_list.append(name)
-            
+
         except (EOFError,IndexError):
             break
 
