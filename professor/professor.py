@@ -2,8 +2,17 @@ from random import randint
 
 def main():
     level=get_level()
-    integer = generate_integer(level)
-    result=int(input(integer))
+    score=
+    while True:
+        try:
+            for _ in range(10):
+                integer = generate_integer(level)
+                result=int(input(integer))
+                if result==integer:
+                    continue
+                else:
+                    pass
+
 
 
 
@@ -25,10 +34,10 @@ def generate_integer(level):
     start=10**(level-1)
     end=10**level-1
 
-    for _ in range(10):
-        x=randint(start,end)
-        y=randint(start,end)
-        return f'{x} + {y} ='
+    x=randint(start,end)
+    y=randint(start,end)
+    print(f'{x} + {y} =')
+    return x+y
 
 if __name__=="__main__":
     main()
