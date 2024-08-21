@@ -13,7 +13,7 @@ def main():
             break
     print('/n')
     if len(name_list)>1:
-        result=p.join(name_list[:-1]) + ',and'+name_list[-1]
+        result=p.join(name_list[:-1]) + ', and '+name_list[-1]
 
     else:
         result=name_list[0]
