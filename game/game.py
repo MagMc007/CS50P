@@ -9,14 +9,17 @@ def main():
         else:
             break
     integer = randint(1, n)
+
     while True:
         guess = int(input("Guess: "))
         if guess < 0:
             pass
         else:
             break
+
     if guess > integer:
         print("Too large!")
+        
     elif guess < integer:
         print("Too small!")
     else:
