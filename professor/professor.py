@@ -1,7 +1,8 @@
 from random import randint
 
 def main():
-    generate_integer()
+    result=int(input(generate_integer()'))
+    
     score=0
 
 
@@ -25,8 +26,7 @@ def generate_integer():
     for _ in range(10):
         x=randint(start,end)
         y=randint(start,end)
-        print(f'{x} + {y} =')
-        if 
+        return f'{x} + {y} ='
 
 
 main()
