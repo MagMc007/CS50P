@@ -26,6 +26,7 @@ def generate_integer():
         x=randint(start,end)
         y=randint(start,end)
         print(f'{x} + {y} =')
-    
+        if 
+
 
 main()
