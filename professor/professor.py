@@ -15,5 +15,5 @@ def get_level():
 
 def generate_integer():
     for _ in range (10):
-        x=random.randint()
+        x=random.randint(1,)
 
