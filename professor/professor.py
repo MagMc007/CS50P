@@ -24,6 +24,6 @@ def generate_integer():
     for _ in range (10):
         x=random.randint(10^(lev-1),10^lev)
         y=random.randint(10^(lev-1),10^lev)
-        return x+y
+        return f'{x} + {y} ='
 
 main()
