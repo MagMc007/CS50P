@@ -17,7 +17,7 @@ def main():
         raise IndexError
 
     elif len(name_list)>1:
-        result=p.join(name_list[:-1]) + ', and '+name_list[-1]
+        result=p.join(name_list[:])
 
     else:
         result=name_list[0]
