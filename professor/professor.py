@@ -12,7 +12,7 @@ def get_level():
         try:
             n=int(input('Level: '))
             if not n in [1,2,3]:
-                pass
+                raise ValueError
             else:
                 return n
         except ValueError:
