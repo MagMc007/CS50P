@@ -20,7 +20,7 @@ def main():
             break
         except ValueError:
             pass
-    print(f"You got{score}")
+    print(f"You got {score}")
 
 
 
