@@ -2,11 +2,9 @@ import random
 
 def main():
     get_level()
-    generate_integer()
-    
+    print(generate_integer())
+
     score=0
-
-
 
 
 def get_level():
@@ -28,3 +26,4 @@ def generate_integer():
         y=random.randint(10^(lev-1),10^lev)
         return x+y
 
+main()
