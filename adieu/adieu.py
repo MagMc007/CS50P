@@ -13,10 +13,10 @@ def main():
             break
 
     if len(name_list)>1:
-        result=','.join(name_list[:-1]) + ',and'+name_list[-1]
+        result=p.join(name_list[:-1]) + ',and'+name_list[-1]
 
-    elif:
-        result=namelist[1]
+    else:
+        result=name_list[1]
 
     print('Adieu, adieu, to'+ result)
 
