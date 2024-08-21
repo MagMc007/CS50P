@@ -12,11 +12,11 @@ def main():
 
                 if result==integer:
                     score+=1
-                    
+
                 else:
                     for _ in range(3):
                         print('EEE')
-                        break
+                        pass
                     print(integer)
                 break
         except ValueError:
