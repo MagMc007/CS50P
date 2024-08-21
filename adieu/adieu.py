@@ -14,15 +14,11 @@ def main():
             break
 
     print('/n')
-    if name_list:
-        if len(name_list)>1:
-            result=p.join(name_list[:])
+    if len(name_list)>1:
+        result=p.join(name_list[:])
 
-        elif len(name_list)==1:
-            result=name_list[0]
-    else:
-        pass
-
+    elif len(name_list)==1:
+        result=name_list[0]
 
     print(f'Adieu, adieu, to {result}')
 
