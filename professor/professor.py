@@ -5,7 +5,7 @@ def main():
     score=0
     while True:
         try:
-            for _ in range(10):
+            for _ in range(3):
                 integer = generate_integer(level)
                 result=int(input(integer))
                 if result==integer:
