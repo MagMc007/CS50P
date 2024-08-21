@@ -4,7 +4,7 @@ from random import randint
 def main():
     while True:
         n = int(input("Level: "))
-        if n < 0:
+        if n < 0 or n.isnum():
             pass
         else:
             break
