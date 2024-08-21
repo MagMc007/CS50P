@@ -1,16 +1,19 @@
 from random import randint
 
-
-def main():
+def get_positive_int(prompt):
     while True:
         try:
-            n = int(input("Level: "))
+            n = int(input(prompt))
             if n < 0:
                 pass
             else:
                 break
         except ValueError:
             pass
+
+
+def main():
+
     integer = randint(1, n)
 
     while True:
