@@ -2,7 +2,7 @@ from random import randint
 
 def main():
     get_level()
-    print(generate_integer())
+    #generate_integer()
 
     score=0
 
@@ -27,6 +27,7 @@ def generate_integer():
     for _ in range(10):
         x=randint(start,end)
         y=randint(start,end)
-        return f'{x} + {y} ='
+        print(f'{x} + {y} =')
+    return
 
 main()
