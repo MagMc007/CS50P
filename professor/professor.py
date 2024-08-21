@@ -13,7 +13,7 @@ def main():
                 else:
                     for _ in range(3):
                         print('EEE')
-                        pass
+                        break
                     print(integer)
                 break
         except ValueError:
