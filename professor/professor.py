@@ -18,7 +18,7 @@ def main():
                 break
         except ValueError:
             pass
-        print(f"You got{score}")
+    print(f"You got{score}")
 
 
 
@@ -42,7 +42,7 @@ def generate_integer(level):
 
     x=randint(start,end)
     y=randint(start,end)
-    print(f'{x} + {y} =')
+    print(f'{x} + {y} = ')
     return x+y
 
 if __name__=="__main__":
