@@ -20,6 +20,8 @@ def main():
 
     elif len(name_list)==1:
         result=name_list[0]
+    else:
+        result=None
 
     print(f'Adieu, adieu, to {result}')
 
