@@ -2,17 +2,23 @@ from random import randint
 
 def main():
     level=get_level()
-    score=
+    score=0
     while True:
         try:
             for _ in range(10):
                 integer = generate_integer(level)
                 result=int(input(integer))
                 if result==integer:
-                    continue
+                    score+=1
                 else:
-                    pass
-
+                    for _ in range(3):
+                        print('EEE')
+                        pass
+                    print(result)
+                break
+        except ValueError:
+            pass
+        print(f"you got{score}")
 
 
 
