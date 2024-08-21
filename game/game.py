@@ -4,12 +4,11 @@ from random import randint
 def main():
     while True:
         try:
-            while True:
-                n =int (input("Level: "))
-                if n < 0:
-                    pass
-                else:
-                    break
+            n =int (input("Level: "))
+            if n < 0:
+                pass
+            else:
+                break
         except ValueError:
             pass
     integer = randint(1, n)
