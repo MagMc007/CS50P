@@ -14,11 +14,11 @@ def main():
                     for _ in range(3):
                         print('EEE')
                         pass
-                    print(result)
+                    print(integer)
                 break
         except ValueError:
             pass
-        print(f"you got{score}")
+        print(f"You got{score}")
 
 
 
