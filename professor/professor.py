@@ -10,13 +10,13 @@ def main():
 def get_level():
     while True:
         try:
-            n=int(input('Level: '))
-            if not n in [1,2,3]:
-                raise ValueError
+            level = int(input("Enter a level (1, 2, or 3): "))
+            if level in [1, 2, 3]:
+                return level
             else:
-                return n
+                print("Invalid input. Please enter 1, 2, or 3.")
         except ValueError:
-            pass
+            print("Invalid input. Please enter a number.")
 
 def generate_integer():
     lev=get_level()
