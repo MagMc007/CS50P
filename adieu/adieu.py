@@ -18,7 +18,7 @@ def main():
     else:
         result=name_list[0]
 
-    print('Adieu, adieu, to'+ result)
+    print('Adieu, adieu, to '+ result)
 
 if __name__=="__main__":
     main()
