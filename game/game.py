@@ -14,7 +14,10 @@ def main():
     integer = randint(1, n)
 
     while True:
-        guess = int(input("Guess: "))
+        try:
+            guess = int(input("Guess: "))
+        except ValueError:
+            pass
         if guess < 0:
             pass
         elif guess > integer:
