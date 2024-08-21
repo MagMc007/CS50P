@@ -8,6 +8,7 @@ def main():
         try:
             name=input('Name: ').capitalize().strip()
             name_list.append(name)
+            
 
         except (EOFError):
             break
