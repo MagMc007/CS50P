@@ -24,7 +24,7 @@ def generate_integer():
     start=10**(lev-1)
     end=10**lev-1
 
-    for _ in range (10):
+    for _ in range(10):
         x=randint(start,end)
         y=randint(start,end)
         return f'{x} + {y} ='
