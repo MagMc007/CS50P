@@ -10,11 +10,11 @@ def main():
 def get_level():
     while True:
         try:
-            n=int(input('level'))
-            if n not in [1,2,3]:
-                pass
-            else:
+            n=int(input('Level: '))
+            if n in [1,2,3]:
                 return n
+            else:
+                pass
         except ValueError:
             pass
 
