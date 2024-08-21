@@ -8,12 +8,14 @@ def main():
     while True:
         try:
             name=input('Name: ').capitalize().strip()
-            name_list.append(name)
+            if name:
+                name_list.append(name)
 
         except EOFError:
             break
 
     print('/n')
+    
     if len(name_list)>1:
         result=p.join(name_list[:])
 
