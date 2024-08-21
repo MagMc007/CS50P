@@ -6,10 +6,13 @@ def main():
     while True:
         try:
             for _ in range(3):
+
                 integer = generate_integer(level)
                 result=int(input(integer))
+
                 if result==integer:
                     score+=1
+                    
                 else:
                     for _ in range(3):
                         print('EEE')
