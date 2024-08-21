@@ -1,4 +1,4 @@
-from random randint
+from random import randint
 
 def main():
     get_level()
@@ -14,14 +14,14 @@ def get_level():
             if n not in [1,2,3]:
                 pass
             else:
-                return
+                return n
         except ValueError:
             pass
 
 def generate_integer():
     lev=get_level()
     start=10**(lev-1)
-    end=10**lev
+    end=10**lev-1
 
     for _ in range (10):
         x=randint(start,end)
