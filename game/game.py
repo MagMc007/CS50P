@@ -18,13 +18,16 @@ def main():
     integer = randint(1, level)
 
     guess = get_positive_int("Guess: ")
+
     while True:
         if guess < 0:
             pass
         elif guess > integer:
             print("Too large!")
+            break
         elif guess < integer:
             print("Too small!")
+            break
         else:
             print("Just right!")
             break
