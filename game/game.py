@@ -2,12 +2,15 @@ import random
 
 def main():
     while True:
-        try:
-            n = int(input('Level: '))
-            
+        n = int(input('Level: '))
+        if n<0:
+            pass
 
     integer=random.randint(1,n)
-    guess=int(input('Guess: '))
+    while True:
+        guess=int(input('Guess: '))
+        if guess<0:
+            pass
     if guess>integer:
         print('Too large!')
     elif guess<integer:
