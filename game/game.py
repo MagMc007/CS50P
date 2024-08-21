@@ -16,19 +16,20 @@ def main():
     while True:
         try:
             guess = int(input("Guess: "))
+            if guess < 0:
+                pass
+            elif guess > integer:
+                print("Too large!")
+                pass
+            elif guess < integer:
+                print("Too small!")
+                pass
+            else:
+                break
+
         except ValueError:
             pass
-        if guess < 0:
-            pass
-        elif guess > integer:
-            print("Too large!")
-            pass
 
-        elif guess < integer:
-            print("Too small!")
-            pass
-        else:
-            break
 
     print("Just right!")
 
