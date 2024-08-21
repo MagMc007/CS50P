@@ -3,8 +3,11 @@ from random import randint
 
 def main():
     while True:
-        n = int(input("Level: "))
-        if n < 0 or n.isnum():
+        n = input("Level: ")
+        if not n.isdigit():
+            pass
+        n=int(n)
+        if n < 0 :
             pass
         else:
             break
