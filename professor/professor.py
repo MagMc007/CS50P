@@ -17,7 +17,6 @@ def get_level():
             pass
 
 def generate_integer():
-    #for _ in range (10):
-    #    x=random.randint(1,)
+    for _ in range (10):
+        x=random.randint(1,)
 
-get_level()
