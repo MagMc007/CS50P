@@ -9,14 +9,12 @@ def main():
             name=input('Name: ').capitalize().strip()
             name_list.append(name)
 
-        except (EOFError,IndexError):
+        except (EOFError):
             break
 
     print('/n')
-    if len(name_list)==0:
-        raise IndexError
 
-    elif len(name_list)>1:
+    if len(name_list)>1:
         result=p.join(name_list[:])
 
     else:
