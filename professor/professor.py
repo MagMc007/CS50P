@@ -1,7 +1,9 @@
 from random import randint
 
 def main():
-    result=int(input(generate_integer()))
+    level=get_level()
+    integer = generate_integer(level)
+    #result=int(input(integer))
 
 
 
@@ -27,5 +29,5 @@ def generate_integer(level):
         y=randint(start,end)
         return f'{x} + {y} ='
 
-
-main()
+if __name__=="__main__":
+    main()
