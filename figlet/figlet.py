@@ -3,19 +3,17 @@ from random import choices
 from pyfiglet import Figlet
 
 
-
-
 def main():
     figlet=Figlet()
 #check if coditioins are met
     if len(sys.argv)==1:
         font=choices(figlet.getFonts())
 
-    elif len(sys.argv)==3 and (sys.argv[1]== "-f" and sys.argv[1] == "--font"):
+    elif len(sys.argv)==3 and (sys.argv[1] in ["-f","--font"]):
 
         font=sys.argv[2]
 
-        if not font in figlet.getFonts():
+        if font not in figlet.getFonts():
             sys.exit('Invalid usage')
 
     else:
