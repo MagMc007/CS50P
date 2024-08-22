@@ -52,13 +52,7 @@ def generate_integer(level):
 
         except ValueError:
             pass
-
-
     print(f"You got {score}")
-
-
-
-
 
 
 
