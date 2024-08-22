@@ -5,7 +5,7 @@ import sys
 try:
     #get the argument
     if len(sys.argv)==2:
-        n=float(sys.argv[1])
+        n=int(sys.argv[1])
     else:
         print('Missing command-line argument')
         sys.exit()
