@@ -6,7 +6,8 @@ try:
     if len(sys.argv)==2:
         n=float(sys.argv[1])
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
-    bitcoin_rate=response.json["bpi"]["USD"]["rate"]
+    bitcoin_rate=response.json()
+    print(bitcoin_rate)
 except ValueError:
     print('Argument must be number')
     sys.exit()
