@@ -45,7 +45,7 @@ def generate_integer(level):
 
                 else:
                     print(value)
-                    break
+                break
 
             except ValueError:
                 pass
