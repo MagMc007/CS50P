@@ -10,7 +10,7 @@ try:
         sys.exit()
 
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
-    print(response)
+    info=response.json
 except ValueError:
     print('Argument must be number')
     sys.exit()
