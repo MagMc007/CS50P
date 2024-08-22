@@ -45,7 +45,7 @@ def generate_integer(level):
                     continue
 
                 else:
-                    print(value)
+                    print(f'{x} + {y} = {value}')
                 break
 
             except ValueError:
