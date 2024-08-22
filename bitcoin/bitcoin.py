@@ -12,14 +12,14 @@ try:
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
     info=response.json()
     bitcoin_exchange=info["bpi"]["USD"]["rate"]
-    print(bitcoin_exchange)
+    print(float(bitcoin_exchange))
 
     #bitcoin_exchange=float(bitcoin_exchange)
 
 except ValueError:
     print('Argument must be number')
     sys.exit()
-    
+
 except requests.RequestException:
     pass
 
