@@ -32,25 +32,23 @@ def generate_integer(level):
 
         trials=0
         value=x+y
-        while trial<3:
+        while trials<3:
             try:
                 result=int(input(f'{x} + {y} = '))
 
                 if result==value:
                     score+=1
                     break
-
-                elif result!=value:
-                    print('EEE')
-                    trials+=1
-                    continue
-
                 else:
-                    print(f'{x} + {y} = {value}')
-                break
+                    print('EEE')
 
             except ValueError:
-                pass
+                print('EEE')
+            trials+=1
+            if trials==3:
+                print(f'{x} + {y} = {value}')
+
+
     print(f"You got {score}")
 
 
