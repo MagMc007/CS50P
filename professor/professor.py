@@ -28,10 +28,11 @@ def generate_integer(level):
         x=randint(100,999)
         y=randint(100,999)
 
+    score=0
+
     while True:
         try:
             for _ in range(3):
-                value=x+y
                 result=int(input(f'{x} + {y} = '))
 
                 if result==value:
@@ -40,10 +41,8 @@ def generate_integer(level):
                     raise ValueError
             break
         except ValueError:
-             for _ in range(3):
-                print('EEE')
-                pass
-             print(value)
+            pass
+
 
     print(f"You got {score}")
 
