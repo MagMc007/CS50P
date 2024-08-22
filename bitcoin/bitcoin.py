@@ -4,9 +4,11 @@ import sys
 def main():
     try:
         if len(sys.argv)==2:
-            amount=sys.argv[1]
-        else:
-            
+            n=float(sys.argv[1])
+    except ValueError:
+        sys.exit('Argument must be number')
+
+
 
 
 
