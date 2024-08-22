@@ -1,7 +1,7 @@
 from random import randint
 
 def main():
-    generate_integer()
+    generate_integer(get_level())
 
 
 def get_level():
@@ -33,13 +33,18 @@ def generate_integer(level):
     while True:
         try:
             for _ in range(3):
+                value=x+y
+
                 result=int(input(f'{x} + {y} = '))
 
                 if result==value:
                     score+=1
+
+                elif result!=value:
+                    print('EEE')
                 else:
-                    raise ValueError
-            break
+                    print(value)
+                    break
         except ValueError:
             pass
 
