@@ -8,8 +8,11 @@ try:
         n=float(sys.argv[1])
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
     #get the exchange rate
-    bitcoin_rate=response.json()
-    bitcoin_rate
+    info=response.json()
+    bitcoin_exchange=info["bpi"]["USD"]["rate"]
+    print(bitcoin_exchange)
+
+
 except ValueError:
     print('Argument must be number')
     sys.exit()
