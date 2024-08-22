@@ -40,13 +40,19 @@ def get_level():
 
 def generate_integer(level):
 
-    start=10**(level-1)
-    end=10**level-1
-
-    x=randint(start,end)
-    y=randint(start,end)
-
+    if level==1:
+        x=randint(0,9)
+        y=randint(0,9)
+    elif level==2:
+        x=randint(10,99)
+        y=randint(10,99)
+    else:
+        x=randint(100,999)
+        y=randint(100,999)
     return x,y
+
+
+
 
 if __name__=="__main__":
     main()
