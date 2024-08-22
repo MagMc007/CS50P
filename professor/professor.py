@@ -38,6 +38,7 @@ def generate_integer(level):
 
                 if result==value:
                     score+=1
+                    break
 
                 elif result!=value:
                     print('EEE')
