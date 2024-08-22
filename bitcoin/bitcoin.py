@@ -13,13 +13,13 @@ try:
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
     #get the exchange rate
     info=response.json()
-    bitcoin_exchange=float(info["bpi"]["USD"]["rate"])
+    bitcoin_exchange=info["bpi"]["USD"]["rate"]
 
 
-    #print(f"${bitcoin_exchange:,.4f}")
+    print(f"${bitcoin_exchange:,.4f}")
 
 
-except ValueError: 
+except ValueError:
     print('Command-line argument is not a number')
     sys.exit()
 
