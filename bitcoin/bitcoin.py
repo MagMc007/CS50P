@@ -10,7 +10,11 @@ try:
         sys.exit()
 
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
-    info=response.json
+    info=response.json()
+    bitcoin_exchange=info["bpi"]["USD"]["rate"]
+    bitcoin_exchange=float(bitcoin_exchange)
+
+
 except ValueError:
     print('Argument must be number')
     sys.exit()
