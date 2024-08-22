@@ -40,7 +40,7 @@ def generate_integer(level):
 
                 if result==value:
                     score+=1
-
+                    
 
                 elif result!=value and trials!=3:
                     print('EEE')
