@@ -42,7 +42,7 @@ def generate_integer(level):
                 elif result!=value and trials<3:
                     print('EEE')
                     trials+=1
-                    pass
+                    continue
 
                 else:
                     print(value)
