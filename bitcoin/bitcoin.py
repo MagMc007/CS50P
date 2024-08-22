@@ -19,7 +19,7 @@ try:
     #print(f"${bitcoin_exchange:,.4f}")
 
 
-except ValueError:
+except ValueError: 
     print('Command-line argument is not a number')
     sys.exit()
 
