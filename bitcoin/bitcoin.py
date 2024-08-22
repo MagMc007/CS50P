@@ -9,7 +9,7 @@ try:
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
     #get the exchange rate
     bitcoin_rate=response.json()
-    print(bitcoin_rate)
+    bitcoin_rate
 except ValueError:
     print('Argument must be number')
     sys.exit()
