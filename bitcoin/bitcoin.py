@@ -8,7 +8,7 @@ try:
         n = float(sys.argv[1])
     else:
         print("Missing command-line argument")
-        sys.exit()
+        sys.exit(1)
     #get the exchange rate
     response = requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
     info = response.json()
@@ -19,7 +19,7 @@ try:
 
 except ValueError:
     print("Argument must be number")
-    sys.exit()
+    sys.exit(1)
 
 except requests.RequestException:
-    pass
+    sys.exit(1)
