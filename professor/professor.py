@@ -32,14 +32,14 @@ def generate_integer(level):
 
         trials=0
         value=x+y
-        while True:
+        while trial<3:
             try:
                 result=int(input(f'{x} + {y} = '))
 
                 if result==value:
                     score+=1
 
-                elif result!=value and trials<3:
+                elif result!=value:
                     print('EEE')
                     trials+=1
                     continue
