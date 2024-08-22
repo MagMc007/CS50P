@@ -3,6 +3,7 @@ from random import randint
 def main():
     level=get_level()
     score=0
+    trials=0
     while True:
         try:
             for _ in range(3):
