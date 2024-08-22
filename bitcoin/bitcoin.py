@@ -1,30 +1,21 @@
 import requests
 import sys
 
-
-try:
     #get the argument
+try:
     if len(sys.argv)==2:
-        n=sys.argv[1]
+        n=float(sys.argv[1])
     else:
-        print('Missing command-line argument')
+        print("Missing command-line argument")
         sys.exit()
 
-   """response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
-    #get the exchange rate
-    info=response.json()
-    bitcoin_exchange=info["bpi"]["USD"]["rate"]
-
-
-    print(f"${bitcoin_exchange:,.4f}") """
-
-
+    response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
+    print(response)
 except ValueError:
-    print('Command-line argument is not a number')
+    print('Argument must be number')
     sys.exit()
-
-#except requests.RequestException:
- #   pass
+except requests.RequestException:
+    pass
 
 
 
