@@ -1,4 +1,5 @@
 from t import calc
+import pytest
 
 def main():
     test_calc()
