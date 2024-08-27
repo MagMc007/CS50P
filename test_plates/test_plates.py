@@ -3,6 +3,7 @@ from plates import is_valid
 
 def test_plate1():
     assert is_valid("HELLO") == True
+    assert is_valid("CS50") == True
 
 
 def test_plate2():
@@ -26,5 +27,5 @@ def test_plate6():
     assert is_valid("CS05") == False
 
 
-def test_plate7():
-    assert is_valid("CS50") == True
+
+
