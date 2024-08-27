@@ -28,7 +28,7 @@ def test_plate6():
 
 
 def test_plate7():
-    assert is_valid("#$%") == False
+    assert is_valid("ABC!") == False
 
 
 
