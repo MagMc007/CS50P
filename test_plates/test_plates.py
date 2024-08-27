@@ -26,5 +26,5 @@ def test_plate6():
     assert is_valid("CS05") == False
 
 
-def test_plate6():
+def test_plate7():
     assert is_valid("CS50") == True
