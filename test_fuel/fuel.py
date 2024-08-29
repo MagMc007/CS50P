@@ -12,9 +12,7 @@ def convert(fraction):
             y = int(y)
             if x<y:
                 return round((x*100)/y)
-            else:
-                fraction=input('Fraction: ')
-                pass
+            
 
         except (ZeroDivisionError,ValueError):
             raise
