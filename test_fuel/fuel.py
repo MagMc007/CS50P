@@ -18,7 +18,7 @@ def convert(fraction):
 
             return round((x*100)/y)
         except(ZeroDivisionError,ValueError):
-            raise
+            pass
 
 
 
