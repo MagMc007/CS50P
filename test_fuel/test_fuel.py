@@ -1,4 +1,5 @@
 from fuel import convert,gauge
+import pytest
 
 
 def test_input():
@@ -7,6 +8,6 @@ def test_empty():
     assert convert('1/100')==1 and gauge(1)=='E'
 def test_fulll():
     assert convert('99/100')==99 and gauge(100)=="F"
-def test_zero_div():
-    assert conver('5/0')==ZeroDivisionError
+def test_zero_division():
+    with pytest.raises(ZeroDivisionError)
 
