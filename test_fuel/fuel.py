@@ -4,7 +4,6 @@ def main():
     print(gauge(percent))
 
 
-
 def convert(fraction):
     while True:
         try:
@@ -13,8 +12,6 @@ def convert(fraction):
             y = int(y)
             if x>y:
                 raise ValueError
-                fraction = input("Fraction: ")
-                return fraction
 
             return round((x*100)/y)
         except(ZeroDivisionError,ValueError):
