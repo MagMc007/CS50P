@@ -1,17 +1,22 @@
 def main():
     fraction = input("Fraction: ")
-    percent  = convert(fraction)
-    print(gauge(percent))
+    try:
+        percent  = convert(fraction)
+        print(gauge(percent))
+    except (ZeroDivisionError,ValueError) as e:
+        print(e)
+
 
 
 def convert(fraction):
     try:
         x, y = fraction.split('/')
-        x = int(x)
-        y = int(y)
+        x,y = int(x),int(y)
 
         if x>y:
             raise ValueError
+        if y==0:
+            raise ZeroDivisionError
 
         return round((x*100)/y)
 
