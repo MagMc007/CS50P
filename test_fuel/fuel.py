@@ -12,9 +12,10 @@ def convert(fraction):
             if x>y:
                 fraction = input("Fraction: ")
                 continue
-            break
-            return round((x*100)/y)
-         
+            else:
+                return round((x*100)/y)
+        except(ValueError,ZeroDivisionError):
+            continue
 def gauge(percentage):
 
     if percentage <= 1:
