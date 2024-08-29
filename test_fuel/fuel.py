@@ -6,22 +6,17 @@ def main():
 
 def convert(fraction):
     try:
-        X, Y = fraction.split("/")
-        X, Y = int(X), int(Y)
+        x, y = fraction.split('/')
+        x = int(x)
+        y = int(y)
+        
+        if x>y:
+            raise ValueError
 
-        if Y == 0:
-            raise ZeroDivisionError("Cannot divide by zero.")
+        return round((x*100)/y)
 
-        if X > Y:
-            raise ValueError("X cannot be greater than Y.")
-
-        percentage = round((X / Y) * 100)
-        return percentage
-
-    except ValueError:
-        raise ValueError("Invalid input. X and Y must be integers.")
-
-
+    except (ZeroDivisionError,ValueError):
+        raise
 
 
 def gauge(percentage):
