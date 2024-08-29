@@ -13,7 +13,7 @@ def convert(fraction):
         x, y = fraction.split('/')
         x,y = int(x),int(y)
 
-        if x>y:\
+        if x>y:
             raise ValueError("x can't be greater than y")
         if y==0:
             raise ZeroDivisionError("can't divide by zero")
