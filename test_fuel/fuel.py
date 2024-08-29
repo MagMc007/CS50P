@@ -13,7 +13,6 @@ def convert(fraction):
             y = int(y)
             if x>y:
                 raise ValueError
-            else:
                 fraction = input("Fraction: ")
 
             return round((x*100)/y)
