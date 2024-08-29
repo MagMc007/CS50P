@@ -5,7 +5,7 @@ def main():
 
 
 def convert(fraction):
-    x,y=input('Fraction: ').split('/')
+    x,y=fraction.split('/')
     x=int(x)
     y=int(y)
     return round((x*100)/y)
