@@ -1,10 +1,12 @@
-from fuel import convert
+from fuel import convert,gauge
 
 
-def test_convert():
-    assert convert('1/4')==25
-def test_convert_per_zero():
-    assert convert('1/0')== raise ZeroDivisionError
-def test_convert_greater():
-    assert convert('3/2')== raise ValueError
+def test_input():
+    assert convert('1/4')==25 and gauge(25)=='25%'
+def test_empty():
+    assert convert('1/100')==1 and gauge(1)=='E'
+def test_fulll():
+    assert convert('99/100')==99 and gauge(100)=="F"
+def test_zero_div():
+    assert conver('5/0')==ZeroDivisionError
 
