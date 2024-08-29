@@ -9,7 +9,7 @@ def convert(fraction):
         x, y = fraction.split('/')
         x = int(x)
         y = int(y)
-        
+
         if x>y:
             raise ValueError
 
