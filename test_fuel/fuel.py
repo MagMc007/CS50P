@@ -9,10 +9,10 @@ def convert(fraction):
         x, y = fraction.split('/')
         x = int(x)
         y = int(y)
-
-    
-
-        return round((x*100)/y)
+        if x<y:
+            return round((x*100)/y)
+        else:
+            pass
 
     except (ZeroDivisionError,ValueError):
         raise
