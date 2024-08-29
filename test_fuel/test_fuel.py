@@ -1,5 +1,5 @@
 from fuel import convert,gauge
-import pytes
+import pytest
 
 
 def test_input():
