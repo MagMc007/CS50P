@@ -16,7 +16,7 @@ def convert(fraction):
                 fraction = input("fraction: ")
                 pass
 
-        except(ZeroDivisionError,ValueError):
+        except (ZeroDivisionError,ValueError):
             raise
 
 
