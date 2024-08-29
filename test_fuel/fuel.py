@@ -5,19 +5,19 @@ def main():
 
 
 def convert(fraction):
-    while True:
-        try:
-            x, y = fraction.split('/')
-            x = int(x)
-            y = int(y)
-            if x<=y:
-                return round((x*100)/y)
-            else:
-                fraction = input("fraction: ")
-                pass
+    try:
+        x, y = fraction.split('/')
+        x = int(x)
+        y = int(y)
+        if y==0:
+            raise ZeroDivisionError()
+        if x>y:
+            raise ValueError()
 
-        except (ZeroDivisionError,ValueError):
-            raise
+        return round((x*100)/y)
+
+    except (ZeroDivisionError,ValueError):
+        raise
 
 
 def gauge(percentage):
