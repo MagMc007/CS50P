@@ -5,17 +5,11 @@ def main():
 
 
 def convert(fraction):
-    while True:
-        try:
-            x,y=fraction.split('/')
-            x,y=int(x),int(y)
-            if x>y:
-                fraction = input("Fraction: ")
-                continue
-            else:
-                return round((x*100)/y)
-        except(ValueError,ZeroDivisionError):
-            continue
+    x,y=input('Fraction: ').split('/')
+    x=int(x)
+    y=int(y)
+    return round((x*100)/y)
+
 def gauge(percentage):
 
     if percentage <= 1:
