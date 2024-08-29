@@ -5,7 +5,7 @@ def main():
      #print(gauge(percentage))
 
 
-def convert(fraction): 
+def convert(fraction):
     try:
         x, y = fraction.split("/")
 
@@ -14,11 +14,13 @@ def convert(fraction):
 
         if x > y:
             raise ValueError
+        
+        return round((x * 100) / y)
 
     except (ZeroDivisionError, ValueError):
         pass
 
-    return round((x * 100) / y)
+
 
 def gauge(percentage):
     if percentage <= 1:
