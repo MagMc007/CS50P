@@ -14,9 +14,9 @@ def convert(fraction):
         x,y = int(x),int(y)
 
         if x>y:
-            raise ValueError
+            raise ValueError("x can't be greater than y")
         if y==0:
-            raise ZeroDivisionError
+            raise ZeroDivisionError("can't divide by zero")
 
         return round((x*100)/y)
 
