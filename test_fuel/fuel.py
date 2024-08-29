@@ -10,13 +10,14 @@ def convert(fraction):
             x, y = fraction.split('/')
             x = int(x)
             y = int(y)
-            if x>y:
-                raise ValueError
+            if x<=y:
+                return round((x*100)/y)
+            else:
+                fraction = input("fraction: ")
+                pass
 
-            return round((x*100)/y)
         except(ZeroDivisionError,ValueError):
-            pass
-
+            raise
 
 
 def gauge(percentage):
