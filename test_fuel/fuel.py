@@ -14,7 +14,7 @@ def convert(fraction):
             if x>y:
                 raise ValueError
                 fraction = input("Fraction: ")
-                pass
+                return fraction
 
             return round((x*100)/y)
         except(ZeroDivisionError,ValueError):
