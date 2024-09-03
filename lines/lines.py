@@ -22,8 +22,9 @@ def line_count(file_name):
     try:
         line_count = 0
         with open(file_name) as file:
-            for line.lstrip() in file:
-                if not file.startswith("#"):
+            for line in file:
+                line=line.lstrip()
+                if not line.startswith("#"):
                     line_count += 1
 
 
