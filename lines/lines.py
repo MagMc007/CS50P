@@ -11,7 +11,8 @@ try:
         sys.exit("Too many command-line arguments")
 except IndexError:
     sys.exit("Too few command_line arguments")
-
+except NameError:
+    sys.exit("Not a Python file")
 
 
 
