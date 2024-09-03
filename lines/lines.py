@@ -1,5 +1,10 @@
 import sys
 
+def main():
+    file_name=get_file_name()
+    print(line_count(file_name))
+
+
 def get_file_name():
     try:
         if len(sys.argv)==2:
@@ -11,10 +16,12 @@ def get_file_name():
         else:
             sys.exit("Too many command-line arguments")
         return sys.argv[1]
-    except IndexError:
-        sys.exit("Too few command_line arguments")
+
     except NameError:
         sys.exit("Not a Python file")
+
+def line_count(file_name):
+    with open(file_name) as file:
 
 
 
