@@ -2,13 +2,13 @@ import sys
 
 def main():
     file_name=get_file_name()
-    #print(line_count(file_name))
+    print(line_count(file_name))
 
 #get the proper file name
 def get_file_name():
     try:
         if len(sys.argv)==2:
-            fl_nm,extension=file_name.split(".")
+            fl_nm,extension=sys.argv[1].split(".")
             if extension != "py" :
                 sys.exit("Not a python file")
         elif len(sys.argv)<2:
