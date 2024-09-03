@@ -2,7 +2,7 @@ import sys
 
 def main():
     file_name=get_file_name()
-    #print(line_count(file_name))
+    print(line_count(file_name))
 
 #get the proper file name
 def get_file_name():
@@ -18,6 +18,8 @@ def get_file_name():
         return sys.argv[1]
     except NameError:
         sys.exit("Not a Python file")
+
+#getting the line count
 def line_count(file_name):
     try:
         line_count = 0
@@ -27,9 +29,7 @@ def line_count(file_name):
                 if not line.startswith("#"):
                     line_count += 1
 
-
-
-
+        return line_count
     except FileNotFoundError:
         sys.exit("File does not exist")
 
