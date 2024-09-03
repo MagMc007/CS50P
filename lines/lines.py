@@ -2,7 +2,7 @@ import sys
 
 def main():
     file_name=get_file_name()
-   # print(line_count(file_name))
+    print(line_count(file_name))
 
 #get the proper file name
 def get_file_name():
