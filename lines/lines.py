@@ -21,7 +21,9 @@ def get_file_name():
 def line_count(file_name):
     try:
         with open(file_name) as file:
-            
+            for line in file:
+                
+
 
 
 
