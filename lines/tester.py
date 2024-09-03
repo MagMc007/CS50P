@@ -4,8 +4,7 @@ def main():
         print("Valid")
     else:
         print("Invalid")
-
-
+#this is
 def is_valid(plate):
     if not plate.isalnum():
         return False
@@ -15,7 +14,9 @@ def is_valid(plate):
 
     if not plate[:2].isalpha():
         return False
-
+#h
+#k
+#k
     if any(char.isdigit() for char in plate):
         for i, char in enumerate(plate):
             if char.isdigit():
@@ -24,7 +25,9 @@ def is_valid(plate):
                 if not plate[i:].isdigit():
                     return False
                 break
-
     return True
-
+"""teste
+dgd
+ddfhb
+"""
 main()
