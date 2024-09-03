@@ -16,8 +16,8 @@ def get_file_name():
         else:
             sys.exit("Too many command-line arguments")
         return sys.argv[1]
-    except NameError:
-        sys.exit("Not a Python file")
+   # except NameError:
+        #sys.exit("Not a Python file")
 
 #getting the line count
 def line_count(file_name):
