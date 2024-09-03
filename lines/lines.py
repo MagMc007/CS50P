@@ -22,7 +22,7 @@ def line_count(file_name):
     try:
         line_count = 0
         with open(file_name) as file:
-            for line in file:
+            for line.lstrip() in file:
 
 
 
