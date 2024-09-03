@@ -29,12 +29,10 @@ def line_count(file_name):
         line_count = 0
         with open(file_name) as file:
             for line in file:
-                line = line.strip()
-                if line.startswith("#") or line.isspace():
-                    pass
-                else:
-                    line_count += 1
-
+                stripped_line = line.strip()
+                if stripped_line.startswith("#") or not stripped_line:
+                    continue
+                line_count += 1
         return line_count
 
     except FileNotFoundError:
