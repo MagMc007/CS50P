@@ -20,10 +20,9 @@ def get_file_name():
         sys.exit("Not a Python file")
 def line_count(file_name):
     try:
+        line_count = 0
         with open(file_name) as file:
             for line in file:
-                
-
 
 
 
