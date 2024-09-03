@@ -1,10 +1,11 @@
+from PIL import Image,ImageFilter
+
+
 def main():
-    x=int(input('whats x '))
-    print(calc(x))
+    with Image.open("Picture1.png") as img:
+        img=img.rotate(80)
+        img=img.filter(Imagefilter.BLUR)
+        img.save("Pic2.png")
 
-def calc(x):
-    return x*x
 
-if __name__=="__main__":
-    main()
-
+main()
