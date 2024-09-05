@@ -19,7 +19,8 @@ def get_file():
 def tabulate():
     try:
         with open(sys.argv[1]) as file:
-            
+            reader = csv.reader(file)
+
 
 
     except FileNotFoundError:
