@@ -37,7 +37,7 @@ def read_existing_file(file_name):
         with open(file_name[1]) as file:
             reader = csv.DictReader(file)
             for row in reader:
-                first_name, last_name = row["name"].split(",")
+                last_name, first_name = row["name"].split(",")
                 data.append(
                     {
                         "first_name": first_name,
