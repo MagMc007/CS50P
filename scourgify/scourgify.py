@@ -47,7 +47,7 @@ def read_existing_file(file_name):
                 )
         return data
     except FileNotFoundError:
-        sys.exit(f"Could not read {file_names[1]}")
+        sys.exit(f"Could not read {file_name[1]}")
 
 
 def write_new_file(file_name, data):
