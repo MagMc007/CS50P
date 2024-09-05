@@ -4,7 +4,7 @@ from tabulate import tabulate
 
 
 def main():
-    print(tabulate(get_file()))
+    print(tabulate_file(get_file()))
 
 
 def get_file():
@@ -23,7 +23,7 @@ def get_file():
         sys.exit("Not a CSV file")
 
 
-def tabulate(file_csv):
+def tabulate_file(file_csv):
     data = []
     try:
         with open(file_csv) as file:
