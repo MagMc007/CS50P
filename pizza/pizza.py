@@ -33,7 +33,7 @@ def tabulate_file(file_csv):
 
         return tabulate(data, header="firstrow", tablefmt="grid")
 
-    except FileNotFoundError:
+    except NameError:
         sys.exit("Not a CSV file")
 
 
