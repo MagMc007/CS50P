@@ -23,21 +23,23 @@ def get_files_names():
     except ValueError:
         sys.exit("Not a CSV file")
 
-def crt_nw_file(file_names):
+def read_existing_file(file_name):
     data=[]
     try:
-        with open(file_names[1]) as file:
+        with open(file_name[1]) as file:
             reader=DictReader(file)
             for row in reader:
                 first_name,last_name=row["name"].split(",").
                 data.append({"first_name":first_name,"last_name":last_name.strip(),"house":row["house"]})
-       with open(file_names[2],"a") as file:
-            for info in data:
-               writer=DictWriter(file)
-
-
-
-
+        return data
     except FileNotFoundError:
         sys.exit(f"Could not read {file_names[1]}")
+def write_new_file(file_name):
+    with open(file_name[2],"a") as file:
+
+
+
+
+
+
 
