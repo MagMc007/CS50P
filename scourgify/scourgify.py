@@ -8,17 +8,34 @@ def check_file(file_name):
     return True
 
 
-def get_file():
+def get_files_names():
     try:
         if len(sys.argv) > 3:
             sys.exit("Too many command-line arguments")
         elif len(sys.argv) < 3:
             sys.exit("Too few command-line arguments")
         else:
-            if check_file(sys.argv[1]) and check_file(sys.argv[2]):
+            if not (check_file(sys.argv[1]) and check_file(sys.argv[2])):
+                sys.exit("Not a csv file")
+        return sys.argv
+
+    except ValueError:
+        sys.exit("Not a CSV file")
+
+def crt_nw_file(file_names):
+    data=[]
+    try:
+        with open(file_names[1]) as file:
+            for row in file:
+                reader=DictReader(file)
+                data.append(reader)
+        with open(file_names[2],"a") as file:
+            for info in data:
+                writer=DictWriter(file)
                 
 
 
 
-    except ValueError:
-        sys.exit("Not a CSV file")
+    except FileNotFoundError:
+        sys.exit(f"Could not read {file_names[1]}")
+
