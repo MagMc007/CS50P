@@ -28,9 +28,9 @@ def crt_nw_file(file_names):
     try:
         with open(file_names[1]) as file:
             reader=DictReader(file)
-            for name,house in reader:
-                first_name,last_name=name.split(",").
-                data.append({"first_name":first_name,"last_name":last_name.strip(),"house":house})
+            for row in reader:
+                first_name,last_name=row["name"].split(",").
+                data.append({"first_name":first_name,"last_name":last_name.strip(),"house":row["house"]})
        with open(file_names[2],"a") as file:
             for info in data:
                writer=DictWriter(file)
