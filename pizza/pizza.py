@@ -2,30 +2,36 @@ import sys
 import csv
 from tabulate import tabulate
 
+
 def main():
+    print(tabulate(get_file()))
+
 
 def get_file():
     try:
-        if len(sys.argv)>2:
+        if len(sys.argv) > 2:
             sys.exit("Too many command-line arguments")
-        elif len(sys.argv)<2:
+        elif len(sys.argv) < 2:
             sys.exit("Too few command-line arguments")
         else:
-            _ , extension=sys.argv[1].split(".")
+            _, extension = sys.argv[1].split(".")
             if extension != csv:
                 sys.exit("Not a CSV file")
+
+        return sys.argv[1]
     except ValueError:
         sys.exit("Not a CSV file")
-def tabulate():
-    data=[]
+
+
+def tabulate(file_csv):
+    data = []
     try:
-        with open(sys.argv[1]) as file:
+        with open(file_csv) as file:
             reader = csv.reader(file)
             for row in reader:
                 data.append(row)
-                
-    print(tabulate(data,header="firstrow",tablefmt="grid"))
 
+        return tabulate(data, header="firstrow", tablefmt="grid")
 
     except FileNotFoundError:
         sys.exit("Not a CSV file")
