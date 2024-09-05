@@ -1,5 +1,5 @@
 import sys
-
+ def main():
 
 def get_file():
     try:
@@ -13,13 +13,14 @@ def get_file():
                 sys.exit("Not a CSV file")
     except ValueError:
         sys.exit("Not a CSV file")
-#def tabulate():
+def tabulate():
+    try:
+        with open(sys.argv[1]) as file:
 
-    #try:
-        #with open(sys.argv[1]) as file:
+
+    except FileNotFoundError:
+        sys.exit("Not a CSV file")
 
 
-   # except FileNotFoundError:
-        #sys.exit("Not a CSV file")
-
-get_file()
+if __name__ == "__main__":
+    main()
