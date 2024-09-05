@@ -1,4 +1,5 @@
 import sys
+import csv
 
 def check_file(file_name):
     file_name=file_name.split(".")
@@ -26,13 +27,13 @@ def crt_nw_file(file_names):
     data=[]
     try:
         with open(file_names[1]) as file:
-            for row in file:
-                reader=DictReader(file)
+            reader=DictReader(file)
+            for row in reader:
                 data.append(reader)
         with open(file_names[2],"a") as file:
             for info in data:
                 writer=DictWriter(file)
-                
+
 
 
 
