@@ -3,7 +3,7 @@ import csv
 
 
 def main():
-    file_names = get_file_name()
+    file_names = get_files_name()
     read_file = read_existing_file(file_names)
     write_new_file(file_names, read_file)
 
