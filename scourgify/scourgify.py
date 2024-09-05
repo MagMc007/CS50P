@@ -1,6 +1,12 @@
 import sys
 import csv
 
+
+def main():
+    file_name=get_file_name()
+    read_file=read_existing_file(file_name)
+    write_new_file()
+
 def check_file(file_name):
     file_name=file_name.split(".")
 
@@ -9,7 +15,7 @@ def check_file(file_name):
     return True
 
 
-def get_files_names():
+def get_files_name():
     try:
         if len(sys.argv) > 3:
             sys.exit("Too many command-line arguments")
@@ -27,19 +33,23 @@ def read_existing_file(file_name):
     data=[]
     try:
         with open(file_name[1]) as file:
-            reader=DictReader(file)
+            reader=csv.DictReader(file)
             for row in reader:
                 first_name,last_name=row["name"].split(",").
                 data.append({"first_name":first_name,"last_name":last_name.strip(),"house":row["house"]})
         return data
     except FileNotFoundError:
         sys.exit(f"Could not read {file_names[1]}")
+
 def write_new_file(file_name):
     with open(file_name[2],"a") as file:
+        writer=csv.writter(file)
+        writer.writerow(data)
 
 
 
 
 
-
+if __name__=="__main__":
+    main()
 
