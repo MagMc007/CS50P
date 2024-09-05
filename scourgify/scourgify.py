@@ -29,7 +29,8 @@ def crt_nw_file(file_names):
         with open(file_names[1]) as file:
             reader=DictReader(file)
             for row in reader:
-                data.append(reader)
+                data.append({"fname":})
+
         with open(file_names[2],"a") as file:
             for info in data:
                 writer=DictWriter(file)
