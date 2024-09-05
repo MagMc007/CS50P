@@ -34,7 +34,7 @@ def tabulate_file(file_csv):
         print(tabulate(data, headers="firstrow", tablefmt="grid"))
 
     except FileNotFoundError:
-        sys.exit("Not a CSV file")
+        sys.exit("File does not exist")
 
 
 if __name__ == "__main__":
