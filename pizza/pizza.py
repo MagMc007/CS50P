@@ -4,7 +4,7 @@ from tabulate import tabulate
 
 def main():
 
-def get_file():
+def get_file(): 
     try:
         if len(sys.argv)>2:
             sys.exit("Too many command-line arguments")
