@@ -4,9 +4,8 @@ def check_file(file_name):
     file_name=file_name.split(".")
 
     if file_name[1]!="csv":
-        sys.exit("")
-
-
+        sys.exit("Not a csv file")
+    
 
 
 def get_file():
