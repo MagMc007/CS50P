@@ -3,9 +3,9 @@ import csv
 
 
 def main():
-    file_name=get_file_name()
-    read_file=read_existing_file(file_name)
-    write_new_file()
+    file_names=get_file_name()
+    read_file=read_existing_file(file_names)
+    write_new_file(file_names,read_file)
 
 def check_file(file_name):
     file_name=file_name.split(".")
@@ -41,7 +41,7 @@ def read_existing_file(file_name):
     except FileNotFoundError:
         sys.exit(f"Could not read {file_names[1]}")
 
-def write_new_file(file_name):
+def write_new_file(file_name,data):
     with open(file_name[2],"a") as file:
         writer=csv.writter(file)
         writer.writerow(data)
