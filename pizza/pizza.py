@@ -1,5 +1,8 @@
 import sys
- def main():
+import csv
+from tabulate import tabulate
+
+def main():
 
 def get_file():
     try:
