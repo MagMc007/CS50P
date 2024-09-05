@@ -8,7 +8,9 @@ def get_file():
         sys.exit("Too few command-line arguments")
     else:
         _ , extension=sys.argv[1].split(".")
-        if extension !=
+        if extension != csv:
+            sys.exit("Not a CSV file")
+            
 def tabulate():
     try:
         with open(sys.argv[1]) as file:
