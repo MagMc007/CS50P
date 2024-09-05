@@ -4,7 +4,7 @@ from tabulate import tabulate
 
 
 def main():
-    print(tabulate_file(get_file()))
+    tabulate_file(get_file())
 
 
 def get_file():
@@ -15,8 +15,8 @@ def get_file():
             sys.exit("Too few command-line arguments")
         else:
             _, extension = sys.argv[1].split(".")
-            if extension != csv:
-                sys.exit("Not a CSV file")
+            #if extension != csv:
+                #sys.exit("Not a CSV file")
 
         return sys.argv[1]
     except ValueError:
@@ -31,9 +31,9 @@ def tabulate_file(file_csv):
             for row in reader:
                 data.append(row)
 
-        return tabulate(data, header="firstrow", tablefmt="grid")
+        print(tabulate(data, header="firstrow", tablefmt="grid"))
 
-    except NameError:
+    except FileNotFoundError:
         sys.exit("Not a CSV file")
 
 
