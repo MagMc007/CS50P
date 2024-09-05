@@ -12,7 +12,7 @@ def get_file():
             if extension != csv:
                 sys.exit("Not a CSV file")
     except ValueError:
-        sys.exit("Not a CSV file")`
+        sys.exit("Not a CSV file")
 #def tabulate():
 
     #try:
