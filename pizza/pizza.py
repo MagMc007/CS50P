@@ -15,8 +15,8 @@ def get_file():
             sys.exit("Too few command-line arguments")
         else:
             _, extension = sys.argv[1].split(".")
-            #if extension != csv:
-                #sys.exit("Not a CSV file")
+            if extension != "csv":
+                sys.exit("Not a CSV file")
 
         return sys.argv[1]
     except ValueError:
@@ -31,7 +31,7 @@ def tabulate_file(file_csv):
             for row in reader:
                 data.append(row)
 
-        print(tabulate(data, header="firstrow", tablefmt="grid"))
+        print(tabulate(data, headers="firstrow", tablefmt="grid"))
 
     except FileNotFoundError:
         sys.exit("Not a CSV file")
