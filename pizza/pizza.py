@@ -11,11 +11,13 @@ def get_file():
         if extension != csv:
             sys.exit("Not a CSV file")
 
-def tabulate():
-    
-    try:
-        with open(sys.argv[1]) as file:
-            for
+#def tabulate():
 
-    except FileNotFoundError:
-        sys.exit("Not a CSV file")
+    #try:
+        #with open(sys.argv[1]) as file:
+
+
+   # except FileNotFoundError:
+        #sys.exit("Not a CSV file")
+
+get_file()
