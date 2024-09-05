@@ -10,8 +10,9 @@ def get_file():
         _ , extension=sys.argv[1].split(".")
         if extension != csv:
             sys.exit("Not a CSV file")
-            
+
 def tabulate():
+    
     try:
         with open(sys.argv[1]) as file:
             for
