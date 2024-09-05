@@ -5,7 +5,7 @@ def check_file(file_name):
 
     if file_name[1]!="csv":
         sys.exit("Not a csv file")
-    
+    return True
 
 
 def get_file():
@@ -15,6 +15,9 @@ def get_file():
         elif len(sys.argv) < 3:
             sys.exit("Too few command-line arguments")
         else:
+            if check_file(sys.argv[1]) and check_file(sys.argv[2]):
+                
+
 
 
     except ValueError:
