@@ -17,10 +17,14 @@ def get_file():
     except ValueError:
         sys.exit("Not a CSV file")
 def tabulate():
+    data=[]
     try:
         with open(sys.argv[1]) as file:
             reader = csv.reader(file)
-
+            for row in reader:
+                data.append(row)
+                
+    print(tabulate(data,header="firstrow",tablefmt="grid"))
 
 
     except FileNotFoundError:
