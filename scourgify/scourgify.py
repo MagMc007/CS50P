@@ -52,7 +52,7 @@ def read_existing_file(file_name):
 
 def write_new_file(file_name, data):
     with open(file_name[2], "w") as file:
-        writer = csv.DictWriter(file, fieldnames = ["first_name", "last_name", "house"])
+        writer = csv.DictWriter(file, fieldnames = ["first_name ", " last_name", " house"])
         writer.writeheader()
         writer.writerows(data)
 
