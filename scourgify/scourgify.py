@@ -40,8 +40,8 @@ def read_existing_file(file_name):
                 last_name, first_name = row["name"].split(",")
                 data.append(
                     {
-                        "first_name": first_name,
-                        "last_name": last_name.strip(),
+                        "first": first_name,
+                        "last": last_name.strip(),
                         "house": row["house"],
                     }
                 )
@@ -52,7 +52,7 @@ def read_existing_file(file_name):
 
 def write_new_file(file_name, data):
     with open(file_name[2], "w") as file:
-        writer = csv.DictWriter(file, fieldnames = ["first_name ", " last_name", " house"])
+        writer = csv.DictWriter(file, fieldnames = ["first", "last", "house"])
         writer.writeheader()
         writer.writerows(data)
 
