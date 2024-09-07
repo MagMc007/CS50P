@@ -40,8 +40,8 @@ def read_existing_file(file_name):
                 last_name, first_name = row["name"].split(",")
                 data.append(
                     {
-                        "first": first_name,
-                        "last": last_name.strip(),
+                        "first": first_name.strip(),
+                        "last": last_name,
                         "house": row["house"],
                     }
                 )
