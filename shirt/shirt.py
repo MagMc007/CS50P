@@ -8,10 +8,10 @@ def get_file_name():
         elif len(sys.argv) < 3:
             sys.exit("Too few command-line arguments")
         else:
-            if
-    
+            if check_file(sys.argv[1])
+
 
 def check_file(file_name):
-    if file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG"))
+    if not file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG"))
         sys.exit("Not a  file")
     return True
