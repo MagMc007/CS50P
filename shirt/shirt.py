@@ -21,8 +21,9 @@ def get_file_name():
             sys.exit("Too few command-line arguments")
         else:
             if check_file(sys.argv[1]) and check_file(sys.argv[2]):
-                if splitter(sys.argv[2]) == splitter(sys.argv[1]):
-                    return sys.argv
+                if not(splitter(sys.argv[2]) == splitter(sys.argv[1])):
+                    sys.exit("Input and output have different extensions")
+                return sys.argv
     except ValueError:
         sys.exit("Invalid input")
 
