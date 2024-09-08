@@ -1,10 +1,14 @@
 import sys
-
+def main():
+    get_file_name()
 def check_file(file_name):
-    if not file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG"))
+    if not file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG")):
         sys.exit("Not a  file")
     return True
 
+def splitter(file_name):
+    _,extension=file_name.split(".")
+    return extension
 
 def get_file_name():
     try:
@@ -14,8 +18,12 @@ def get_file_name():
             sys.exit("Too few command-line arguments")
         else:
             if check_file(sys.argv[1]) and check_file(sys.argv[2]):
-                
+                if splitter(sys.argv[2]) == splitter(sys.argv[1]):
+                    return sys.argv
+    except ValueError:
+        sys.ext("Invalid input")
 
-
+if __name__=="__main__":
+    main()
 
 
