@@ -3,7 +3,7 @@ def main():
     get_file_name()
 def check_file(file_name):
     if not file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG")):
-        sys.exit("Not a  file")
+        sys.exit("Invalid input")
     return True
 
 def splitter(file_name):
@@ -21,7 +21,7 @@ def get_file_name():
                 if splitter(sys.argv[2]) == splitter(sys.argv[1]):
                     return sys.argv
     except ValueError:
-        sys.ext("Invalid input")
+        sys.exit("Invalid input")
 
 if __name__=="__main__":
     main()
