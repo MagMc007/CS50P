@@ -3,7 +3,7 @@ import sys
 
 def main():
     get_file_name()
-    
+
 def check_file(file_name):
     if not file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG")):
         sys.exit("Invalid input")
@@ -26,7 +26,7 @@ def get_file_name():
     except ValueError:
         sys.exit("Invalid input")
 
-if __name__=="__main__":
+if __name__ == "__main__":
     main()
 
 
