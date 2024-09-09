@@ -23,16 +23,16 @@ def get_file_name():
             if check_file(sys.argv[1]) and check_file(sys.argv[2]):
                 if not(splitter(sys.argv[2]) == splitter(sys.argv[1])):
                     sys.exit("Input and output have different extensions")
-                return sys.argv
+                return sys.argv[1:]
     except ValueError:
         sys.exit("Invalid input")
 
 def the_job(image_names):
     try:
-        before,after=image_names
-        shirt = Image.open(before)
-        size=shirt.size
-        before.paste(after)
+        shirt,background=image_names
+        shirt=Image.open(shirt)
+        background=Image.open(back_ground)
+        background.paste(shirt,(100,100),overlay)
 
     except FileNotFoundError:
         sys.exit("Input file does not exist")
