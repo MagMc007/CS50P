@@ -33,6 +33,7 @@ def image_overlay(image_names):
        img=Image.open(img_before)
        image_after=ImageOps.fit(img,(300,300))
        Image.save(image_after)
+       
     except FileNotFoundError:
         sys.exit("Input file does not exist")
 if __name__ == "__main__":
