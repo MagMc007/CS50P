@@ -29,10 +29,7 @@ def get_file_name():
 
 def the_job(image_names):
     try:
-        images=[]
-        for img in image_name:
-            image=Image.open(img)
-            images.append(image)
+        
 
     except FileNotFoundError:
         sys.exit("Input file does not exist")
