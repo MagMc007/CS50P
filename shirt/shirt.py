@@ -22,7 +22,7 @@ def get_file_name():
             sys.exit("Too few command-line arguments")
         else:
             if check_file(sys.argv[1]) and check_file(sys.argv[2]):
-                if not(splitter(sys.argv[2]) == splitter(sys.argv[1])):
+                if not splitter(sys.argv[2]) == splitter(sys.argv[1]):
                     sys.exit("Input and output have different extensions")
                 return sys.argv[1:]
     except ValueError:
@@ -34,7 +34,7 @@ def image_overlay(image_names):
        img=Image.open(img_before)
        overlay_image=Image.open("shirt.png")
        image_resized=ImageOps.fit(img,(300,300),method=Image.BICUBIC,bleed=0.0,centering=(0.5,0.5))
-       image_resized.paste(overlay_image,(0,0),overlay)
+       image_resized.paste(overlay_image,(0,0),overlay_image)
        image_resized.save(image_after)
 
     except FileNotFoundError:
