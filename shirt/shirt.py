@@ -29,9 +29,10 @@ def image_overlay(image_names):
     try:
        img_before,image_after=image_names
        img=Image.open(img_before)
-       image_after=ImageOps.fit(img,(300,300),method=Image.BICUBIC,bleed=0.0,centering=(0.5,0.5))
-       image_after.paste(shirt.png)
-       Image.save(image_after)
+       overlay_image=Image.open("shirt.png")
+       image_resized=ImageOps.fit(img,(300,300),method=Image.BICUBIC,bleed=0.0,centering=(0.5,0.5))
+       image_resized.paste(overlay_image,(0,0),overlay)
+       image_resized.save(image_after)
 
     except FileNotFoundError:
         sys.exit("Input file does not exist")
