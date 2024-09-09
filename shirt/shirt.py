@@ -1,5 +1,5 @@
 import sys
-from pil import Image
+from PIL import Image
 
 def main():
     get_file_name()
