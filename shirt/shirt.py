@@ -27,11 +27,11 @@ def get_file_name():
     except ValueError:
         sys.exit("Invalid input")
 
-def the_job(image_names):
+def image_overlay(image_names):
     try:
        img_before,imge_after=image_names
        img=Image.open(img_before)
-       
+        
     except FileNotFoundError:
         sys.exit("Input file does not exist")
 if __name__ == "__main__":
