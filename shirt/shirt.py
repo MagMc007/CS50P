@@ -33,7 +33,7 @@ def image_overlay(image_names):
        img_before,image_after=image_names
        img=Image.open(img_before)
        overlay_image=Image.open("shirt.png")
-       image_resized=ImageOps.fit(img,(300,300),method=Image.BICUBIC,bleed=0.0,centering=(0.5,0.5))
+       image_resized=ImageOps.fit(img,overlay_image.size,method=Image.BICUBIC,bleed=0.0,centering=(0.5,0.5))
        image_resized.paste(overlay_image,(0,0),overlay_image)
        image_resized.save(image_after)
 
