@@ -2,7 +2,7 @@ import sys
 from PIL import Image
 
 def main():
-    get_file_name()
+    image_overlay(get_file_name())
 
 def check_file(file_name):
     if not file_name.endswith((".png",".jpeg",".jpg",".PNG",".JPEG",".JPG")):
