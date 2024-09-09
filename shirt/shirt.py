@@ -27,8 +27,10 @@ def get_file_name():
     except ValueError:
         sys.exit("Invalid input")
 
-def the_job():
-    
+def the_job(image_names):
+    image=[]
+    for 
+
 
 if __name__ == "__main__":
     main()
