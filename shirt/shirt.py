@@ -28,12 +28,14 @@ def get_file_name():
         sys.exit("Invalid input")
 
 def the_job(image_names):
-    images=[]
-    for img in image_name:
-        image=Image.open(img)
-        images.append(image)
+    try:
+        images=[]
+        for img in image_name:
+            image=Image.open(img)
+            images.append(image)
 
-
+    except FileNotFoundError:
+        sys.exit("Input file does not exist")
 if __name__ == "__main__":
     main()
 
