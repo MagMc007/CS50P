@@ -30,7 +30,8 @@ def get_file_name():
 def the_job(image_names):
     try:
         before,after=image_names
-        img=Image.open(before)
+        shirt = Image.open(before)
+        size=shirt.size
 
     except FileNotFoundError:
         sys.exit("Input file does not exist")
