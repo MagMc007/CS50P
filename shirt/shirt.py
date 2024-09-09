@@ -1,5 +1,5 @@
 import sys
-from PIL import Image
+from PIL import Image,ImageOps
 import os
 
 def main():
