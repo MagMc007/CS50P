@@ -29,12 +29,9 @@ def get_file_name():
 
 def the_job(image_names):
     try:
-        shirt,background=image_names
-        shirt=Image.open(shirt)
-        background=Image.open(back_ground)
-        background.paste(shirt,(100,100),overlay)
-
-        Image.save(background)
+       img_before,imge_after=image_names
+       img=Image.open(img_before)
+       
     except FileNotFoundError:
         sys.exit("Input file does not exist")
 if __name__ == "__main__":
