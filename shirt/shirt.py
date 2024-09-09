@@ -32,6 +32,7 @@ def image_overlay(image_names):
        img_before,imge_after=image_names
        img=Image.open(img_before)
        image_after=ImageOps.fit(img,(300,300),method=,bleed=,centering=())
+       
        Image.save(image_after)
 
     except FileNotFoundError:
