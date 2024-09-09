@@ -33,6 +33,7 @@ def the_job(image_names):
         shirt=Image.open(shirt)
         background=Image.open(back_ground)
         background.paste(shirt,(100,100),overlay)
+        
 
     except FileNotFoundError:
         sys.exit("Input file does not exist")
