@@ -10,8 +10,10 @@ def check_file(file_name):
         sys.exit("Invalid input")
     return True
 
-def spliter():
-    
+def splitter(file_name):
+    _, ext = os.path.splitext(file_name)
+    return ext
+
 def get_file_name():
     try:
         if len(sys.argv) > 3:
@@ -20,7 +22,7 @@ def get_file_name():
             sys.exit("Too few command-line arguments")
         else:
             if check_file(sys.argv[1]) and check_file(sys.argv[2]):
-                if not(os.path.splitext(sys.argv[2]) == os.path.splitext(sys.argv[1])):
+                if not(splitter(sys.argv[2]) ==splitter(sys.argv[1])):
                     sys.exit("Input and output have different extensions")
                 return sys.argv[1:]
     except ValueError:
