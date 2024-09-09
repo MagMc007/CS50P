@@ -1,5 +1,6 @@
 import sys
 from PIL import Image
+import os
 
 def main():
     image_overlay(get_file_name())
