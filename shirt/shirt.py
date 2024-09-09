@@ -1,5 +1,5 @@
 import sys
-from pil import image
+from pil import Image
 
 def main():
     get_file_name()
@@ -28,8 +28,10 @@ def get_file_name():
         sys.exit("Invalid input")
 
 def the_job(image_names):
-    image=[]
-    for 
+    images=[]
+    for img in image_name:
+        image=Image.open(img)
+        images.append(image)
 
 
 if __name__ == "__main__":
