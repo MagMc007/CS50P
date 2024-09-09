@@ -10,7 +10,8 @@ def check_file(file_name):
         sys.exit("Invalid input")
     return True
 
-
+def spliter():
+    
 def get_file_name():
     try:
         if len(sys.argv) > 3:
