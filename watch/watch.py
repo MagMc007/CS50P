@@ -6,7 +6,7 @@ def main():
 
 
 def parse(s):
-    pattern = r"https?://(?:www\.)?youtube\.com/embed/(\w{11})"
+    pattern = r"(?:src=\")https?://(?:www\.)?youtube\.com/embed/(\w{11})"
     match = re.search(pattern, s)
     if match:
         return f"https://youtu.be/{match.group(1)}"
