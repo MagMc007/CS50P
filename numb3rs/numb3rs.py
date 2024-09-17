@@ -11,9 +11,10 @@ def validate(ip):
         numbers = matches.group()
 
         for i in numbers:
-            if not 0<=int(i)<=275:
+            if not 0 <= int(i) <= 275:
                 return False
         return True
+    
     return False
 
 
