@@ -10,7 +10,7 @@ def validate(ip):
     if not matches:
         return False
     for number in matches.groups():
-        if not (0 <= int(number) <= 275):
+        if not (0 <= int(number) <= 255):
             return False
     return True
 
