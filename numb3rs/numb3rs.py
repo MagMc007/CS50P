@@ -9,8 +9,8 @@ def validate(ip):
     matches = re.search(pattern,ip)
     if not matches:
         return False
-    for numbers in matches.group():
-        if not (0 <= int(numbers) <= 275):
+    for number in matches.group():
+        if not (0 <= int(number) <= 275):
             return False
     return True
 
