@@ -7,10 +7,11 @@ def main():
 
 
 def parse(s):
-    
-
-
-
+    pattern = r"https?://(?:www\.)?youtube\.com/embed/(.+)"
+    match=re.fullmatch(pattern,s)
+    if match:
+        return f"https://youtu.be/{match.group(1)}"
+    return
 
 
 
