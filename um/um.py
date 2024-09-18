@@ -7,7 +7,10 @@ def main():
 
 
 def count(s):
-
+    count = 0
+    pattern = r"\w?,(um),?\w?"
+    match = findall(pattern,s)
+    
 
 
 
