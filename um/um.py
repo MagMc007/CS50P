@@ -11,9 +11,9 @@ def count(s):
     pattern = r"(um)"
     match = re.findall(pattern,s,re.IGNORECASE)
     if match:
-        for _ in range(len(match.groups())):
+        for _ in range(len(match.group())):
             count += 1
-    return count
+    return count/2
 
 
 
