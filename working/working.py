@@ -28,7 +28,7 @@ def convert(s):
     hour1,minute1,meridiem1=match.groups(1:3)
     hour2,minute2,meridiem2=match.groups(4:6)
     time1= convert_12_to_24(int(hour1),int(minute1 if minute1 else 0,meridiem1)
-    time2= convert_12_to_24(int(hour2),int(minute2) if minute1 else 0,meridiem1)
+    time2= convert_12_to_24(int(hour2),int(minute2) if minute1 else 0,meridiem2)
     return f"{time1} to {time2}"
 
 if __name__ == "__main__":
