@@ -9,7 +9,7 @@ def convert_12_to_24(hour, minute, meridiem):
 
     if meridiem == "AM":
         if hour == 12:
-            hour == 0
+            hour = 0
     elif meridiem == "PM":
         if hour != 12:
             hour += 12
