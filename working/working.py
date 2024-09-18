@@ -7,7 +7,7 @@ def main():
 
 
 def convert(s):
-    pattern = r"(\d):(\d)? (AM|PM) to (\d):(\d)? (AM|PM)"
+    pattern = r"([0-9]{1-2}):(0-9){1-2}? (AM|PM) to ([0-9]{1-2}):([0-9]{1-2})? (AM|PM)"
     match = re.search(pattern, s)
     if match:
         return True
