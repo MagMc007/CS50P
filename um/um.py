@@ -8,7 +8,7 @@ def main():
 
 def count(s):
     count = 0
-    pattern = r"\w?(um).*\w?"
+    pattern = r"(um)"
     match = re.findall(pattern,s,re.IGNORECASE)
     if match:
         for _ in range(len(match.groups())):
