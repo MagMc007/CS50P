@@ -9,9 +9,9 @@ def main():
 def count(s):
     count = 0
     pattern = r".*?(um).*?"
-    match = re.findall(pattern,s,re.IGNORECASE)
-    if match:
-        return match.groups()
+    matches = re.findall(pattern,s,re.IGNORECASE)
+    if matches:
+        return matches.groups()
 
 
 
