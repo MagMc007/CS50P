@@ -11,7 +11,7 @@ def count(s):
     pattern = r".*?(um).*?"
     matches = re.findall(pattern,s,re.IGNORECASE)
     if matches:
-        return matches.group(1)
+        return matches
 
 
 
