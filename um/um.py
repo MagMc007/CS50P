@@ -11,7 +11,7 @@ def count(s):
     pattern = r"(um)"
     match = re.findall(pattern,s,re.IGNORECASE)
     if match:
-        matched_um = match.groups
+        matched_um = match.groups()
         for _ in range(len(matched_um)):
             count += 1
     return count
