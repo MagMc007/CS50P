@@ -9,10 +9,11 @@ def main():
 def count(s):
     count = 0
     pattern = r"\w?,(um),?\w?"
-    match = findall(pattern,s)
-    
-
-
+    match = findall(pattern,s,re.IGNORECASE)
+    if match:
+        for _ in range(len(match.groups())):
+            count += 1
+    return count
 
 
 
