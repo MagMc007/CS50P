@@ -13,6 +13,8 @@ def convert_12_to_24(hour, minute, meridiem):
     elif meridiem == "PM":
         if hour != 12:
             hour += 12
+        else:
+            
 
     if not (0 <= minute < 60):
         raise ValueError("Invalid minute input")
