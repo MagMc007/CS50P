@@ -25,8 +25,8 @@ def convert(s):
     match = re.fullmatch(pattern, s)
     if not match:
         raise ValueError
-    hour1,minute1,meridiem1=match.groups(1:3)
-    hour2,minute2,meridiem2=match.groups(4:6)
+    hour1,minute1,meridiem1,hour2,minute2,meridiem2 = match.groups()
+    
     time1= convert_12_to_24(int(hour1),int(minute1 if minute1 else 0,meridiem1)
     time2= convert_12_to_24(int(hour2),int(minute2) if minute1 else 0,meridiem2)
     return f"{time1} to {time2}"
