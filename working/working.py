@@ -7,7 +7,7 @@ def main():
 
 
 def convert(s):
-    pattern = r"([0-9]{1-2}):([0-9]{1-2})? (AM|PM) to ([0-9]{1-2}):([0-9]{1-2})? (AM|PM)"
+    pattern = r"([0-9]{1-2}):([0-9]{2})? (AM|PM) to ([0-9]{1-2}):([0-9]{1-2})? (AM|PM)"
     match = re.fullmatch(pattern, s)
     if match:
         return True
