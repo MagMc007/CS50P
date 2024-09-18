@@ -7,7 +7,7 @@ def main():
 
 
 def count(s):
-    count = 0
+    #count = 0
     pattern = r".*?(um).*?"
     matches = re.findall(pattern,s,re.IGNORECASE)
     if matches:
