@@ -26,7 +26,7 @@ def convert(s):
     pattern = r"([0-9]{1,2}):?([0-9]{2})? (AM|PM) to ([0-9]{1,2}):?([0-9]{2})? (AM|PM)"
     match = re.fullmatch(pattern, s)
     if not match:
-        raise ValueError
+        raise ValueError("wrong time input")
     hour1, minute1, meridiem1, hour2, minute2, meridiem2 = match.groups()
 
     time1 = convert_12_to_24(int(hour1), int(minute1) if minute1 else 0, meridiem1)
