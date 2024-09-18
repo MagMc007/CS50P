@@ -7,7 +7,10 @@ def main():
 
 
 def convert(s):
-    pattern = r"(\d)([AM|PM]):(\d)([AM|PM]) to "
+    pattern = r"(\d):(\d)? (AM|PM) to (\d):(\d)? (AM|PM)"
+    match = re.search(pattern, s)
+    if match:
+        return True
 
 
 
