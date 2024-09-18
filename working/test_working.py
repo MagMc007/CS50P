@@ -11,3 +11,6 @@ def test_three():
         convert("09:00 AM - 17:00 PM")
     with pytest.raises(ValueError):
         convert("9:60 AM to 5:60 PM")
+def test_four():
+    with pytest.raises(ValueError):
+        convert("cat")
