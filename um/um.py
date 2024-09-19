@@ -1,7 +1,6 @@
 import re
 
 
-
 def main():
     print(count(input("Text: ")))
 
@@ -9,12 +8,11 @@ def main():
 def count(s):
     count = 0
     pattern = r"\b(um)\b"
-    matches = re.findall(pattern,s,re.IGNORECASE)
+    matches = re.findall(pattern, s, re.IGNORECASE)
     if matches:
         for _ in matches:
             count += 1
     return count
-
 
 
 if __name__ == "__main__":
