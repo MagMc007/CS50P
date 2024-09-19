@@ -1,6 +1,6 @@
 import validators
 
-email = "example@example.example"
+email = "username@domain.extension"
 if validators.email(input("Email: ").strip()):
     print("Valid")
 else:
