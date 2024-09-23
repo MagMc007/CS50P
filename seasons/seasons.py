@@ -2,7 +2,7 @@ from datetime import date
 import re
 
 def get_birthday():
-    pattern = r"\d"
+    pattern = r""
 
 
 
