@@ -10,8 +10,8 @@ import re
 def get_birthday():
     user_input = input()
     pattern = r"^([0-9]{1,4})-([0-9]{1,2})-([0-9]{1,2})$"
-    date = re.match(pattern, user_input)
-    year, month, day = match.groups(date)
+    match = re.match(pattern, user_input)
+    year, month, day = match.groups()
     return year, month, day
 get_birthday()
 
