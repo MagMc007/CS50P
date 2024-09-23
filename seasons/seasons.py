@@ -10,13 +10,16 @@ import sys
 
 def get_birthday():
     user_input = input()
-    pattern = r"^([0-9]{1,4})-([0-9]{2})-([0-9]{2})$"
+    pattern = r"^([0-9]{4})-([0-9]{2})-([0-9]{2})$"
     match = re.match(pattern, user_input)
-    if  match:
-        year, month, day = match.groups()
-        return year, month, day
-    else:
+    if  not match:
         sys.exit("Invalid date")
+    year, month, day = match.groups()
+    if 
+
+    return year, month, day
+
+
 
 get_birthday()
 
