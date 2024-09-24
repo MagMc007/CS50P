@@ -13,6 +13,7 @@ class Jar:
     def deposit(self, n):
         if type(n) != int:
             raise ValueError("Deposit can only be an integer ")
+
         if n < 0:
             raise ValueError("Deposit cannot be negative")
 
@@ -24,10 +25,13 @@ class Jar:
     def withdraw(self, n):
         if type(n) != int:
             raise ValueError("withdraw can only be an integer")
+
         if n < 0:
             raise ValueError("Withdaraw cannot be negative")
+
         if n > self.size:
             raise ValueError("Not that muc cookies left")
+        
         self.size -= n
 
 
