@@ -7,7 +7,8 @@ p = inflect.engine()
 
 def main():
     birthday = get_birthday()
-    print(calculate_age_in_minutes(birthday))
+    days = calculate_age_in_minutes(birthday)
+    print(days_in_words(days))
 
 
 
@@ -23,7 +24,7 @@ def get_birthday():
 def calculate_age_in_minutes(birthday):
     today = date.today()
     days = date.__sub__(today, birthday)
-    return timedalta.seconds(days)/60
+    return timedelta.seconds(days)/60
 
 
 def days_in_words(days):
