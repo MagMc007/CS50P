@@ -30,8 +30,8 @@ class Jar:
             raise ValueError("Withdaraw cannot be negative")
 
         if n > self.size:
-            raise ValueError("Not that muc cookies left")
-        
+            raise ValueError("Not that much cookies left")
+
         self.size -= n
 
 
