@@ -1,4 +1,4 @@
-from datetime import date 
+from datetime import date
 import sys
 import inflect
 
@@ -24,7 +24,7 @@ def get_birthday():
 def calculate_age_in_minutes(birthday):
     today = date.today()
     days = today.__sub__(birthday)
-    return delta.days * 24 * 60 + delta.seconds//60
+    return days.days * 24 * 60 + delta.seconds//60
 
 
 def days_in_words(minutes):
