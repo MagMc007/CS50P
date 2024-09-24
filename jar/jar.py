@@ -1,24 +1,24 @@
 class Jar:
     def __init__(self, capacity=12):
         self.capacity = capacity
-        self.size = 0
-        if not 0 < self.capacity <= 12:
+        self._size = 0
+
+        if not 0 < int(self.capacity) <= 12:
             raise ValueError("Over jar's capacity")
 
-
     def __str__(self):
-        return "🍪" * self.capacity
+        return "🍪" * self.-size
 
     def deposit(self, n):
-        return n + self.capacity
+        return n + self._size
 
     def withdraw(self, n):
-        return self.capacity - n
+        self._size - n
 
     @property
     def capacity(self):
-        return capacity
+        return self._capacity
 
     @property
     def size(self):
-        return self.capacity
+        return self._size
