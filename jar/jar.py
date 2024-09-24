@@ -10,7 +10,7 @@ class Jar:
         return "🍪" * self.-size
 
     def deposit(self, n):
-        return n + self._size
+        
 
     def withdraw(self, n):
         self._size - n
