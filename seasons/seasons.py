@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import date
 import sys
 import inflect
 
@@ -8,7 +8,7 @@ p = inflect.engine()
 
 def main():
     birthday = get_birthday()
-    days = calculate_age_in_minutes(birthday)
+    minute = calculate_age_in_minutes(birthday)
     print(days_in_words(days))
 
 
