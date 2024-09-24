@@ -1,10 +1,10 @@
 class Jar:
     def __init__(self, capacity=12):
-        
+
         self.capacity = capacity
         self._size = 0
 
-        if type(capacity) != int and capacity < 0:
+        if type(capacity) != int or capacity < 0:
             raise ValueError("Invalid capacity")
 
     def __str__(self):
