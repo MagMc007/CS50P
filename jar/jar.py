@@ -25,9 +25,8 @@ class Jar:
             raise ValueError("withdraw can only be an integer")
         if n < 0:
             raise ValueError("Withdaraw cannot be negative")
-
-        if self._size -= n > self.capacity:
-            raise ValueError(" capacity")
+        if n > self.size:
+            raise ValueError("Not that muc cookies left")
 
 
     @property
