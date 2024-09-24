@@ -1,5 +1,6 @@
 from datetime import date
 import sys
+import inflect
 
 def get_birthday():
     user_input = input("Date: ")
