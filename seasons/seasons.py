@@ -15,6 +15,8 @@ def get_birthday():
 
     except ValueError:
         sys.exit("Invalid date")
+def calculate_age_in_mins(birthday):
+    
 
 
 
