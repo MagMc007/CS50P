@@ -3,6 +3,8 @@ import sys
 import inflect
 
 
+p= inflect.engine()
+
 def main():
     birthday = get_birthday()
     print(calculate_age_in_minutes(birthday))
@@ -26,6 +28,8 @@ def calculate_age_in_minutes(birthday):
 
 def days_in_words():
     
+
+
 
 
 
