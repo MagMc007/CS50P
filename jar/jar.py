@@ -1,5 +1,6 @@
 class Jar:
     def __init__(self, capacity=12):
+        
         self.capacity = capacity
         self._size = 0
 
@@ -27,6 +28,7 @@ class Jar:
             raise ValueError("Withdaraw cannot be negative")
         if n > self.size:
             raise ValueError("Not that muc cookies left")
+        self.size -= n
 
 
     @property
