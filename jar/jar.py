@@ -16,8 +16,8 @@ class Jar:
 
     @property
     def capacity(self):
-        return self.capacity
+        return capacity
 
     @property
     def size(self):
-        
+        return self.capacity
