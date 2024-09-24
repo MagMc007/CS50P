@@ -20,8 +20,8 @@ def get_birthday():
 
 def calculate_age_in_minutes(birthday):
     today = date.today()
-    days = __sub__(today, birthday)
-    return days
+    def __sub__(today, birthday):
+        
 
 
 
