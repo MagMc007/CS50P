@@ -3,17 +3,21 @@ class Jar:
         self.capacity = capacity
         self._size = 0
 
-        if not 0 < int(self.capacity) <= 12:
-            raise ValueError("Over jar's capacity")
+        if type(capacity) != int and capacity < 0:
+            raise ValueError("Invalid capacity")
 
     def __str__(self):
-        return "🍪" * self.-size
+        return "🍪" * self._size
 
     def deposit(self, n):
+        if n > self.capacity or type(n) != int:
+            raise ValueError("Over jars capacity")
+        self.capacity += n
+
 
 
     def withdraw(self, n):
-        
+
 
     @property
     def capacity(self):
