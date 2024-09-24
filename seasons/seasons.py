@@ -2,9 +2,9 @@ from datetime import date
 import sys
 
 def get_birthday():
-    user_input = input(Date: ")
+    user_input = input("Date: ")
     try:
-        birthday = datetime.strptime(user_input, %Y-%M-%D).date()
+        birthday = datetime.strptime(user_input, "%Y-%M-%D").date()
     except ValueError:
         sys.exit("Invalid date")
 
