@@ -25,7 +25,8 @@ class Jar:
             raise ValueError("withdraw can only be an integer")
         if n < 0:
             raise ValueError("Withdaraw cannot be negative")
-        if self.capacity -= n > self.capacity:
+
+        if self._size -= n > self.capacity:
             raise ValueError(" capacity")
 
 
