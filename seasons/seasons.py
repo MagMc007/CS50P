@@ -9,7 +9,7 @@ def main():
 
 def get_birthday():
     user_input = input("Date: ")
-    
+    year, month, day = map(int, user_input.split("-"))
 
 
 
