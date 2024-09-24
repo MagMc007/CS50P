@@ -27,8 +27,8 @@ def calculate_age_in_minutes(birthday):
     return date.timedelta.seconds(days)/60
 
 
-def days_in_words(days):
-    words = p.number_to_words(days, andword="" )
+def days_in_words(minutes):
+    words = p.number_to_words(minutes, andword="" )
     return f"{words} minutes"
 
 
