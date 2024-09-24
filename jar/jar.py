@@ -1,7 +1,8 @@
 class Jar:
     def __init__(self, capacity=12):
         self.capacity = capacity
-        if capacity > 12:
+        self.size = 0
+        if not 0 < self.capacity <= 12:
             raise ValueError("Over jar's capacity")
 
 
