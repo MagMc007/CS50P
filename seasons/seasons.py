@@ -30,7 +30,7 @@ def calculate_age_in_minutes(birthday):
 
 def days_in_words(minutes):
     words = p.number_to_words(minutes, andword="")
-    return f"{words} minutes"
+    return f"{words.capitalize()} minutes"
 
 
 if __name__ == "__main__":
