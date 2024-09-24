@@ -4,7 +4,7 @@ import inflect
 
 
 def main():
-
+    get_birthday()
 
 
 def get_birthday():
@@ -12,9 +12,9 @@ def get_birthday():
         user_input = input("Date: ")
         year, month, day = map(int, user_input.split("-"))
         return date(year, month, day)
-    
+
     except ValueError:
-        sys.exit("Invalid name")
+        sys.exit("Invalid date")
 
 
 
