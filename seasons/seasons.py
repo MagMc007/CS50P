@@ -5,11 +5,11 @@ import inflect
 
 p = inflect.engine()
 
+
 def main():
     birthday = get_birthday()
     days = calculate_age_in_minutes(birthday)
     print(days_in_words(days))
-
 
 
 def get_birthday():
@@ -21,16 +21,16 @@ def get_birthday():
     except ValueError:
         sys.exit("Invalid date")
 
+
 def calculate_age_in_minutes(birthday):
     today = date.today()
     days = today.__sub__(birthday)
-    return days.days * 24 * 60 + days.seconds//60
+    return days.days * 24 * 60 + days.seconds // 60
 
 
 def days_in_words(minutes):
-    words = p.number_to_words(minutes, andword="" )
+    words = p.number_to_words(minutes, andword="")
     return f"{words} minutes"
-
 
 
 if __name__ == "__main__":
