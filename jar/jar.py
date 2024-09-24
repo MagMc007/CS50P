@@ -1,35 +1,28 @@
 class Jar:
     def __init__(self, capacity=12):
+        if type(capacity) != int or capacity < 0:
+            raise ValueError("Invalid capacity")
 
         self.capacity = capacity
         self._size = 0
-
-        if type(capacity) != int or capacity < 0:
-            raise ValueError("Invalid capacity")
 
     def __str__(self):
         return "🍪" * self._size
 
     def deposit(self, n):
-        if type(n) != int:
-            raise ValueError("Deposit can only be an integer ")
+        if type(n) != int or n < 0 :
+            raise ValueError("Deposit can only be a non-negative integer ")
 
-        if n < 0:
-            raise ValueError("Deposit cannot be negative")
-
-        if self._size += n > self.capacity:
+        if self._size += n > self._capacity:
             raise ValueError("Deposit exceeds jar capacity")
 
-        self.size += n
+        self._size += n
 
     def withdraw(self, n):
-        if type(n) != int:
-            raise ValueError("withdraw can only be an integer")
+        if type(n) != int or n < 0:
+            raise ValueError("withdraw can only be a non-negative integer")
 
-        if n < 0:
-            raise ValueError("Withdaraw cannot be negative")
-
-        if n > self.size:
+        if n > self._size:
             raise ValueError("Not that much cookies left")
 
         self.size -= n
