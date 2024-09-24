@@ -8,7 +8,8 @@ def main():
 
 
 def get_birthday():
-    user_input = 
+    user_input = input("Date: ")
+    
 
 
 if __name__ == "__main__":
