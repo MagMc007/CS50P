@@ -24,7 +24,7 @@ def get_birthday():
 
 def calculate_age_in_minutes(birthday):
     today = date.today()
-    delta = today.__sub__(birthday)
+    delta = today - birthday
     return delta.days * 24 * 60 + delta.seconds // 60
 
 
