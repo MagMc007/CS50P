@@ -10,13 +10,23 @@ class Jar:
         return "🍪" * self._size
 
     def deposit(self, n):
-        if n > self.capacity or type(n) != int:
-            raise ValueError("Over jars capacity")
-        self.capacity += n
+        if type(n) != int:
+            raise ValueError("Deposit can only be an integer ")
+        if n < 0:
+            raise ValueError("Deposit cannot be negative")
 
+        if self._size += n > self.capacity:
+            raise ValueError("Deposit exceeds jar capacity")
 
+        self.size += n
 
     def withdraw(self, n):
+        if type(n) != int:
+            raise ValueError("withdraw can only be an integer")
+        if n < 0:
+            raise ValueError("Withdaraw cannot be negative")
+        if self.capacity -= n > self.capacity:
+            raise ValueError(" capacity")
 
 
     @property
