@@ -8,8 +8,13 @@ def main():
 
 
 def get_birthday():
-    user_input = input("Date: ")
-    year, month, day = map(int, user_input.split("-"))
+    try:
+        user_input = input("Date: ")
+        year, month, day = map(int, user_input.split("-"))
+        return date(year, month, day)
+    
+    except ValueError:
+        sys.exit("Invalid name")
 
 
 
