@@ -8,8 +8,8 @@ p = inflect.engine()
 
 def main():
     birthday = get_birthday()
-    minute = calculate_age_in_minutes(birthday)
-    print(days_in_words(days))
+    minutes = calculate_age_in_minutes(birthday)
+    print(days_in_words(minutes))
 
 
 def get_birthday():
