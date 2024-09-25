@@ -4,6 +4,6 @@ class PDF(FPDF):
 
 
 user_input = input("Name: ")
-pdf = PDF()
+pdf = FPDF()
 pdf.add_page()
 pdf.save("shirtificate")
