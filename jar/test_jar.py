@@ -4,8 +4,14 @@ import unittest
 def test_init():
     jar = Jar()
     assert jar.capacity == 12
+
     jar2 = Jar(10)
     assert jar2.capacity == 10
+
+    jar3 = Jar()
+    assert jar.size == 0
+
+
 
 
 
@@ -21,11 +27,11 @@ def test_str():
 
 
 def test_deposit():
-    jar = Jar(10)
-    
-
-
-
+    jar = Jar()
+    jar.deposit(5)
+    assert jar.size == 5
 
 def test_withdraw():
-    ...
+    jar =Jar()
+    jar.size = 10
+    jar.withdraw
