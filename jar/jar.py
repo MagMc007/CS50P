@@ -10,7 +10,7 @@ class Jar:
         return "🍪" * self._size
 
     def deposit(self, n):
-        if type(n) != int or n < 0 :
+        if type(n) != int or n < 0:
             raise ValueError("Deposit can only be a non-negative integer ")
 
         if self._size + n > self._capacity:
@@ -26,7 +26,6 @@ class Jar:
             raise ValueError("Not that much cookies left")
 
         self._size -= n
-
 
     @property
     def capacity(self):

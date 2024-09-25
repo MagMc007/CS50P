@@ -23,7 +23,9 @@ def test_deposit():
     jar.deposit(10)
     assert jar.size == 10
 
+
 def test_withdraw():
     jar = Jar()
+    jar.deposit(10)
     jar.withdraw(5)
     assert jar.size == 5
