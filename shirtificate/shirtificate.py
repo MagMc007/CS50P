@@ -8,4 +8,4 @@ pdf = FPDF()
 pdf.add_page()
 pdf.cell(text = name
          )
-pdf.save("shirtificate")
+pdf.output("shirtificate.pdf")
