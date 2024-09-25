@@ -2,7 +2,9 @@ from jar import Jar
 import unittest
 
 def test_init():
-    jar = Jar()'
+    jar = Jar()
+    asssert jar.capacity == 12
+    
 
 
 
