@@ -5,7 +5,7 @@ name = input("Name: ")
 pdf = FPDF()
 pdf.add_page()
 pdf.image("shirtificate.png")
-pdf
+pdf.
 pdf.set_text_color(255, 255, 255)
 
 pdf.text(20,10,text=name)
