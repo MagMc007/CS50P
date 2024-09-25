@@ -20,11 +20,10 @@ def test_str():
 
 def test_deposit():
     jar = Jar()
-    jar.deposit(5)
-    assert jar.size == 5
+    jar.deposit(10)
+    assert jar.size == 10
 
 def test_withdraw():
     jar = Jar()
-    jar.size = 10
     jar.withdraw(5)
     assert jar.size == 5

@@ -3,7 +3,7 @@ class Jar:
         if type(capacity) != int or capacity < 0:
             raise ValueError("Invalid capacity")
 
-        self.capacity = capacity
+        self._capacity = capacity
         self._size = 0
 
     def __str__(self):
