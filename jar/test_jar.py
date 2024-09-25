@@ -8,14 +8,6 @@ def test_init():
     jar2 = Jar(10)
     assert jar2.capacity == 10
 
-    jar3 = Jar()
-    assert jar.size == 0
-
-
-
-
-
-
 
 def test_str():
     jar = Jar()
@@ -32,7 +24,7 @@ def test_deposit():
     assert jar.size == 5
 
 def test_withdraw():
-    jar =Jar()
+    jar = Jar()
     jar.size = 10
     jar.withdraw(5)
     assert jar.size == 5
