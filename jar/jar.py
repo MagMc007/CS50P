@@ -20,12 +20,12 @@ class Jar:
 
     def withdraw(self, n):
         if type(n) != int or n < 0:
-            raise ValueError("withdraw can only be a non-negative integer")
+            raise ValueError("Withdraw can only be a non-negative integer")
 
         if n > self._size:
             raise ValueError("Not that much cookies left")
 
-        self.size -= n
+        self._size -= n
 
 
     @property
