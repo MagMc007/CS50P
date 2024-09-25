@@ -1,6 +1,7 @@
 from fpdf2 import FPDF
 
-class PDF(FPDF):
+class PDF():
+    
 
 
 user_input = input("Name: ")
