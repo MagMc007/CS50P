@@ -1,4 +1,9 @@
 from fpdf2 import FPDF
 
-user_input = input("Name: ")
+class PDF(FPDF):
 
+
+user_input = input("Name: ")
+pdf = PDF()
+pdf.add_page()
+pdf.save("shirtificate")
