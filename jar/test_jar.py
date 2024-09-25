@@ -19,7 +19,7 @@ def test_str():
 def test_deposit():
     jar = Jar()
     jar.capacity = 10
-    jar.deposit = 5
+    jar.deposit(5)
     assert jar.size == 5
 
 
