@@ -13,7 +13,7 @@ class Jar:
         if type(n) != int or n < 0 :
             raise ValueError("Deposit can only be a non-negative integer ")
 
-        if self._size += n > self._capacity:
+        if self._size + n > self._capacity:
             raise ValueError("Deposit exceeds jar capacity")
 
         self._size += n
