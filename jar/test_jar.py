@@ -2,7 +2,8 @@ from jar import Jar
 import unittest
 
 def test_init():
-    ...
+    jar = Jar()
+    
 
 
 def test_str():
@@ -15,7 +16,10 @@ def test_str():
 
 
 def test_deposit():
-    ...
+    jar = Jar()
+    jar.deposit = 5
+
+
 
 
 def test_withdraw():
