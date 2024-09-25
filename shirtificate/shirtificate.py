@@ -8,5 +8,5 @@ pdf.image("shirtificate.png")
 pdf
 pdf.set_text_color(255, 255, 255)
 
-pdf.text(text=name)
+pdf.text(20,10,text=name)
 pdf.output("shirtificate.pdf")
