@@ -1,4 +1,4 @@
-from fpdf2 import FPDF
+from fpdf import FPDF
 
 user_input = input("Name: ")
 
