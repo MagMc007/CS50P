@@ -1,5 +1,5 @@
 from jar import Jar
-import unittest
+
 
 def test_init():
     jar = Jar()
@@ -34,4 +34,5 @@ def test_deposit():
 def test_withdraw():
     jar =Jar()
     jar.size = 10
-    jar.withdraw
+    jar.withdraw(5)
+    assert jar.size == 5
