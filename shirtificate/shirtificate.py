@@ -4,5 +4,6 @@ user_input = input("Name: ")
 
 pdf = FPDF()
 pdf.add_page()
+pdf.image()
 pdf.cell(text = name)
 pdf.output("shirtificate.pdf")
