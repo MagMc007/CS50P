@@ -2,8 +2,8 @@ from fpdf import FPDF
 
 name = input("Name: ")
 
-pdf = FPDF(format = "A4")
-pdf.add_page(orientation = "p")
+pdf = FPDF(format = "A4",orientation = "p")
+pdf.add_page()
 pdf.image("shirtificate.png")
 pdf.set_font("Arial","B" ,13)
 pdf.set_text_color(255, 255, 255)
