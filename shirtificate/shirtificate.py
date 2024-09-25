@@ -3,7 +3,7 @@ from fpdf import FPDF
 name = input("Name: ")
 
 pdf = FPDF()
-pdf.add_page()
+pdf.add_page(orientation = "p")
 pdf.image("shirtificate.png")
 pdf.
 pdf.set_text_color(255, 255, 255)
