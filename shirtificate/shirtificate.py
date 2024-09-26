@@ -3,7 +3,7 @@ from fpdf import FPDF
 
 class Shirtificate(FPDF):
     def header(self):
-        self.set_font('Arial', 'B', 24)
+        self.set_font('helvetica', 'B', 24)
         self.cell(0, 20, 'CS50 Shirtificate', ln=True, align='C')
 
 
@@ -17,7 +17,7 @@ pdf.set_auto_page_break(auto=False)
 
 pdf.add_page()
 
-pdf.set_font('Arial', 'B', 40)
+pdf.set_font('helvetica', 'B', 40)
 pdf.set_text_color(255, 255, 255)
 
 
