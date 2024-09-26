@@ -3,7 +3,7 @@ from fpdf import FPDF
 
 class Shirtificate(FPDF):
     def header(self):
-        self.set_font('helvetica', 'B', 24)
+        self.set_font('helvetica', 'B', 30)
         self.cell(0, 20, 'CS50 Shirtificate', align='C')
 
 
@@ -27,7 +27,7 @@ image_x = (210 - image_width) / 2
 pdf.image(shirt_image, x=image_x, y=60, w=image_width)
 
 pdf.set_y(150)
-pdf.cell(0, 10, name, align='C')
+pdf.cell(0, 10, name + " took CS50", align='C')
 
 
 pdf.output('shirtificate.pdf')
