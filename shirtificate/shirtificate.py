@@ -3,8 +3,8 @@ from fpdf import FPDF
 
 class Shirtificate(FPDF):
     def header(self):
-        self.set_font('helvetica', 'B', 30)
-        self.cell(0, 20, 'CS50 Shirtificate', align='C')
+        self.set_font('helvetica', 'B', 50)
+        self.cell(0, 60, 'CS50 Shirtificate', align='C')
 
 
 name = input("Name: ")
