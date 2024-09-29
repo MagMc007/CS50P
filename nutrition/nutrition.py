@@ -20,6 +20,7 @@ fruits = {
     "Tangerine": 50,
     "Watermelon": 80,
 }
-user_input = input("Item: ").
+user_input = input("Item: ").title()
 
-print(f"Calories: {calories}")
+if user_input in fruits:
+    print(f"Calories: {fruits[user_input]}")
